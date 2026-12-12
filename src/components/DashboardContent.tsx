@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { getAuthToken, type User } from "@/lib/auth";
 import { useToast } from "@/hooks/use-toast";
+import AdminBlogManager from "@/components/AdminBlogManager";
 import {
   Select,
   SelectContent,
@@ -31,6 +32,7 @@ interface DashboardContentProps {
 }
 
 export default function DashboardContent({ user, onLogout }: DashboardContentProps) {
+  const [activeTab, setActiveTab] = useState<"contacts" | "blog">("contacts");
   const [contacts, setContacts] = useState<Contact[]>([]);
   const [loading, setLoading] = useState(true);
   const [page, setPage] = useState(1);
@@ -181,21 +183,38 @@ export default function DashboardContent({ user, onLogout }: DashboardContentPro
     <div className="min-h-screen bg-background">
       {/* Header */}
       <header className="border-b border-border bg-card">
-        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
+        <div className="container mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
           <div>
             <h1 className="text-2xl font-bold tracking-tight">
-              Contact Dashboard
+              Sales Cowboy Admin Dashboard
             </h1>
             <p className="text-sm text-muted-foreground">Welcome, {user.name || user.email}</p>
           </div>
-          <Button onClick={onLogout} variant="outline">
-            Logout
-          </Button>
+          <div className="flex items-center gap-2">
+            <Button
+              variant={activeTab === "contacts" ? "default" : "outline"}
+              onClick={() => setActiveTab("contacts")}
+            >
+              Contacts &amp; Leads
+            </Button>
+            <Button
+              variant={activeTab === "blog" ? "default" : "outline"}
+              onClick={() => setActiveTab("blog")}
+            >
+              Blog Manager (SEO)
+            </Button>
+            <Button onClick={onLogout} variant="outline">
+              Logout
+            </Button>
+          </div>
         </div>
       </header>
 
       {/* Main Content */}
       <main className="container mx-auto px-4 py-8">
+        {activeTab === "blog" ? (
+          <AdminBlogManager />
+        ) : (
         <Card>
           <CardHeader>
             <div className="flex items-center justify-between">
@@ -318,6 +337,7 @@ export default function DashboardContent({ user, onLogout }: DashboardContentPro
             )}
           </CardContent>
         </Card>
+        )}
       </main>
     </div>
   );

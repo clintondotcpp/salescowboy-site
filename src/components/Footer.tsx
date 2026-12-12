@@ -18,10 +18,16 @@ const divisions = [
 ];
 
 const companyLinks = [
-  { href: "/#services", label: "Four Service Divisions" },
-  { href: "/#case-studies", label: "Verified Case Studies" },
-  { href: "/#about", label: "How Engagement Works" },
-  { href: "/#faq", label: "Frequently Asked Questions" },
+  { href: "/blog/", label: "Blog & Nigerian Pricing Guides" },
+  { href: "/invoice/", label: "Free Nigerian Invoice Generator" },
+  { href: "/solutions/real-estate-proptech-apps/", label: "Real Estate & PropTech Apps" },
+  { href: "/solutions/logistics-dispatch-software/", label: "Logistics & Dispatch Software" },
+  { href: "/solutions/school-erp-cbt-software/", label: "School ERP & CBT Platforms" },
+  { href: "/solutions/ecommerce-mobile-apps-nigeria/", label: "E-Commerce Mobile Apps" },
+  { href: "/web-development-lagos/", label: "Web Development Lagos" },
+  { href: "/digital-marketing-agency-abuja/", label: "Digital Marketing Abuja" },
+  { href: "/web-design-port-harcourt/", label: "Web Design Port Harcourt" },
+  { href: "/web-design-owerri/", label: "Web Design Owerri" },
   { href: "/#contact", label: "Request a Proposal" },
 ];
 

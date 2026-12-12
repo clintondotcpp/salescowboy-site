@@ -1,17 +1,34 @@
 User-agent: *
 Allow: /
+
+# Block internal admin, API, and private client proposals/audits
 Disallow: /dashboard/
 Disallow: /api/
 Disallow: /admin/
+Disallow: /agreement/
+Disallow: /logistics-agreement/
+Disallow: /logistics-proposal/
+Disallow: /proposal/
+Disallow: /real-estate-proposal/
+Disallow: /rental-proposal/
+Disallow: /swiftly-go-proposal/
+Disallow: /tprs-proposal/
+Disallow: /casa-urban-audit/
+Disallow: /ekabo-inn-audit/
+Disallow: /glover-apartments-audit/
+Disallow: /gocap-audit/
+Disallow: /la-maison-audit/
+Disallow: /olympus-hotel-audit/
+Disallow: /sym-hotels-audit/
+Disallow: /mbaise-hotel-checklist/
+Disallow: /audit-generator/
+Disallow: /*.pdf$
 
-# Specific crawl delays for better SEO
 User-agent: Googlebot
 Allow: /
-Crawl-delay: 1
 
 User-agent: Bingbot
 Allow: /
-Crawl-delay: 1
 
 User-agent: Twitterbot
 Allow: /

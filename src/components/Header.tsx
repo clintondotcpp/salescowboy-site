@@ -40,6 +40,12 @@ const Header = () => {
             Hospitality
           </Link>
           <Link
+            href="/blog/"
+            className="text-muted-foreground hover:text-foreground transition-colors"
+          >
+            Blog
+          </Link>
+          <Link
             href="/#case-studies"
             className="text-muted-foreground hover:text-foreground transition-colors"
           >
@@ -95,6 +101,13 @@ const Header = () => {
             className="block py-2 text-foreground font-medium"
           >
             Divisions
+          </Link>
+          <Link
+            href="/blog/"
+            onClick={() => setMobileMenuOpen(false)}
+            className="block py-2 text-foreground font-medium"
+          >
+            Blog &amp; Pricing Guides
           </Link>
           <Link
             href="/#case-studies"

@@ -69,6 +69,27 @@ CREATE TABLE IF NOT EXISTS proposals (
   updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
 );
 
+-- Blog posts table (Admin-manageable SEO blog)
+CREATE TABLE IF NOT EXISTS blog_posts (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  slug TEXT UNIQUE NOT NULL,
+  title TEXT NOT NULL,
+  excerpt TEXT NOT NULL,
+  content TEXT NOT NULL,
+  category TEXT DEFAULT 'Digital Marketing',
+  tags TEXT DEFAULT '',
+  cover_image TEXT DEFAULT '',
+  author TEXT DEFAULT 'Sales Cowboy Editorial Team',
+  meta_title TEXT DEFAULT '',
+  meta_description TEXT DEFAULT '',
+  keywords TEXT DEFAULT '',
+  read_time TEXT DEFAULT '5 min read',
+  status TEXT DEFAULT 'published',
+  published_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
 -- Indexes for performance
 CREATE INDEX IF NOT EXISTS idx_contacts_email ON contacts(email);
 CREATE INDEX IF NOT EXISTS idx_contacts_created_at ON contacts(created_at);
@@ -81,3 +102,6 @@ CREATE INDEX IF NOT EXISTS idx_invoices_number ON invoices(invoice_number);
 CREATE INDEX IF NOT EXISTS idx_invoices_created ON invoices(created_at);
 CREATE INDEX IF NOT EXISTS idx_proposals_id ON proposals(proposal_id);
 CREATE INDEX IF NOT EXISTS idx_proposals_created ON proposals(created_at);
+CREATE INDEX IF NOT EXISTS idx_blog_slug ON blog_posts(slug);
+CREATE INDEX IF NOT EXISTS idx_blog_status ON blog_posts(status);
+CREATE INDEX IF NOT EXISTS idx_blog_published_at ON blog_posts(published_at);

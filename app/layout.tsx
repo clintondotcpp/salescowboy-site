@@ -10,15 +10,24 @@ import PageViewTracker from "@/components/PageViewTracker";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "Sales Cowboy Marketing Solutions | Web, Mobile and Desktop App Development, SEO & Ads That Convert",
-  description: "Bold digital marketing strategies for Nigerian businesses. Expert web & mobile development, SEO dominance, and high-ROI Facebook & Google Ads campaigns across Lagos, Abuja & Nigeria.",
-  keywords: "digital marketing Nigeria, web development Nigeria, SEO Nigeria, Facebook Ads Nigeria, Google Ads Nigeria, marketing agency Lagos, marketing agency Abuja",
+  metadataBase: new URL("https://salescowboy.com.ng"),
+  title: {
+    default: "Sales Cowboy Marketing Solutions | Web, Mobile App Development, SEO & Ads in Nigeria",
+    template: "%s | Sales Cowboy Marketing Solutions",
+  },
+  description: "Full-service digital marketing and software engineering agency in Nigeria. Custom web & mobile apps, SEO dominance, social media management, and high-ROI Facebook & Google Ads across Lagos, Abuja, Port Harcourt & Owerri.",
+  keywords: "digital marketing Nigeria, web development Nigeria, mobile app development Nigeria, SEO agency Nigeria, Facebook Ads Nigeria, Google Ads Nigeria, marketing agency Lagos, web design Abuja, Sales Cowboy Marketing Solutions",
   authors: [{ name: "Sales Cowboy Marketing Solutions" }],
+  verification: {
+    google: "5iMcsN1_wh1-CzLTEkZniLKI01V0_s1ns6lv1heczB0",
+  },
   openGraph: {
-    title: "Sales Cowboy Marketing Solutions | Digital Marketing That Rides Hard & Wins Big",
-    description: "Web development, SEO, Facebook Ads, and Google Ads strategies that conquer the Nigerian market.",
+    title: "Sales Cowboy Marketing Solutions | Web, Mobile Apps, SEO & Ads That Convert",
+    description: "Custom web & mobile app development, SEO, social media management, and high-ROI ad campaigns for Nigerian businesses.",
     type: "website",
     locale: "en_NG",
+    siteName: "Sales Cowboy Marketing Solutions",
+    url: "https://salescowboy.com.ng",
   },
   icons: {
     icon: [
@@ -53,7 +62,6 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="alternate icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" href="/icon.png" />
-        <link rel="canonical" href="https://salescowboy.com.ng/" />
         <link rel="sitemap" href="/sitemap.xml" />
         <meta name="geo.position" content="6.5244;3.3792" />
         <meta name="ICBM" content="6.5244, 3.3792" />
@@ -88,19 +96,30 @@ export default function RootLayout({
                   "addressCountry": "NG",
                 },
                 {
-                  "@type": "State",
+                  "@type": "City",
+                  "name": "Port Harcourt",
+                  "addressCountry": "NG",
+                },
+                {
+                  "@type": "City",
+                  "name": "Owerri",
+                  "addressCountry": "NG",
+                },
+                {
+                  "@type": "Country",
                   "name": "Nigeria",
                   "addressCountry": "NG",
                 },
               ],
               "url": "https://salescowboy.com.ng",
-              "telephone": "+234",
+              "telephone": "+2348104933232",
+              "email": "hello@salescowboy.com.ng",
               "sameAs": [
                 "https://www.facebook.com/share/14bB9mYQd5p/",
                 "https://www.instagram.com/salescowboymarketing",
               ],
-              "priceRange": "₦",
-              "serviceType": ["Digital Marketing", "Web Development", "SEO", "Social Media Ads", "Real Estate Marketing"],
+              "priceRange": "₦50,000 - ₦3,500,000",
+              "serviceType": ["Digital Marketing", "Web Development", "Mobile App Development", "SEO", "Social Media Management", "Social Media Ads", "Real Estate Marketing", "Hospitality Direct Booking Systems"],
             }),
           }}
         />

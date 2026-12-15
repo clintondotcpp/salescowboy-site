@@ -27,6 +27,12 @@ const Header = () => {
         {/* Supafast-style Pill Navigation */}
         <nav className="hidden md:flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-wider">
           <Link
+            href="/ai/"
+            className="px-3.5 py-1.5 rounded-full border border-[#111111] bg-[#111111] text-[#F5D01E] hover:bg-[#F5D01E] hover:text-[#111111] transition-colors"
+          >
+            AI Systems
+          </Link>
+          <Link
             href="/#work"
             className="px-3.5 py-1.5 rounded-full border border-[#111111] bg-white text-[#111111] hover:bg-[#111111] hover:text-white transition-colors"
           >
@@ -81,6 +87,13 @@ const Header = () => {
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <div className="md:hidden border-b-2 border-[#111111] bg-[#F4F3EB] px-4 pt-3 pb-5 space-y-2 text-xs font-extrabold uppercase tracking-wider">
+          <Link
+            href="/ai/"
+            onClick={() => setMobileMenuOpen(false)}
+            className="block py-2.5 px-4 rounded-xl border-2 border-[#111111] bg-[#111111] text-[#F5D01E]"
+          >
+            AI Systems &amp; Live Demos
+          </Link>
           <Link
             href="/#work"
             onClick={() => setMobileMenuOpen(false)}

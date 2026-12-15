@@ -119,7 +119,7 @@ export default function RootLayout({
                 "https://www.instagram.com/salescowboymarketing",
               ],
               "priceRange": "₦50,000 - ₦3,500,000",
-              "serviceType": ["Digital Marketing", "Web Development", "Mobile App Development", "SEO", "Social Media Management", "Social Media Ads", "Real Estate Marketing", "Hospitality Direct Booking Systems"],
+              "serviceType": ["Web Development", "Mobile App Development", "Lead-to-WhatsApp AI Automation", "CRM Systems", "SEO & Local Search", "Meta & Google Paid Ads", "Hospitality Direct Booking Systems"],
             }),
           }}
         />

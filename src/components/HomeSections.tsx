@@ -41,154 +41,90 @@ import {
 
 const serviceDivisions = [
   {
-    id: "marketing",
-    number: "Division A",
-    title: "Marketing & Customer Acquisition",
-    outcome: "Get attention. Generate qualified leads. Win paying customers.",
+    id: "engineering",
+    number: "Pillar 01",
+    title: "Web, Mobile Apps & E-Commerce Engineering",
+    outcome: "Own fast, custom digital infrastructure engineered for Nigerian payments and scale.",
     services: [
       {
-        icon: Megaphone,
-        title: "Paid Advertising (Meta, Google & TikTok)",
+        icon: Code2,
+        title: "Custom Web & Mobile Apps (Android & iOS)",
         description:
-          "Paid campaigns designed to reach your target customers, generate qualified enquiries and track conversions.",
-        href: "/advertising",
-        badge: "Meta & Google Ads",
+          "Bespoke Next.js web portals, React Native mobile apps, and multi-role operational systems with 100% code ownership.",
+        href: "/software-development",
+        badge: "Web & Mobile",
       },
-      {
-        icon: Search,
-        title: "SEO & Local SEO",
-        description:
-          "Local SEO and Google Business Profile optimisation to improve your visibility when nearby customers search for your services.",
-        href: "/seo",
-        badge: "Search Dominance",
-      },
-      {
-        icon: Share2,
-        title: "Social Media Management",
-        description:
-          "Social media management covering content planning, publishing, community engagement and performance reporting.",
-        href: "/social-media-management",
-        badge: "Brand Presence",
-      },
-      {
-        icon: Users2,
-        title: "Influencer Marketing",
-        description:
-          "Vetted creator partnerships aligned with your niche to drive authentic endorsements and measurable customer acquisition.",
-        href: "/influencer-marketing",
-        badge: "Direct Reach",
-      },
-      {
-        icon: Video,
-        title: "Video & Real Estate Media",
-        description:
-          "Commercial reels, 4K architectural property tours and creative visual assets tailored for real estate and brands.",
-        href: "/video-production",
-        badge: "High-Impact Visuals",
-      },
-      {
-        icon: MapPin,
-        title: "Local & Outdoor Advertising",
-        description:
-          "Strategic billboard media, transit branding, and high-impact physical reach across strategic Nigerian corridors.",
-        href: "/local-marketing",
-        badge: "OOH & Billboards",
-      },
-    ],
-  },
-  {
-    id: "technology",
-    number: "Division B",
-    title: "Digital Products & Technology",
-    outcome: "Build the digital infrastructure your business needs to operate and scale.",
-    services: [
       {
         icon: ShoppingBag,
-        title: "Websites & E-Commerce",
+        title: "High-Converting E-Commerce & Paystack Stores",
         description:
-          "Custom, ultra-fast web platforms engineered to convert traffic into revenue, equipped with seamless Paystack/Flutterwave checkouts.",
+          "Synchronized web storefronts and mobile shopping apps equipped with Paystack/Moniepoint checkout, cart upsells, and refill alerts.",
         href: "/ecommerce",
         badge: "Online Stores",
       },
       {
-        icon: Code2,
-        title: "Mobile Apps & Custom Software",
+        icon: Building2,
+        title: "Real Estate, Logistics & School Platforms",
         description:
-          "Scalable iOS, Android, and web applications built with modern architecture to automate internal operations and customer portals.",
-        href: "/software-development",
-        badge: "Custom Web & Mobile",
+          "Industry-specific PropTech affiliate apps, last-mile hub dispatch PWAs, and multi-campus school ERP & CBT suites.",
+        href: "/solutions/real-estate-proptech-apps",
+        badge: "Vertical Platforms",
       },
+    ],
+  },
+  {
+    id: "automation",
+    number: "Pillar 02",
+    title: "Automated Lead-to-WhatsApp & AI Sales Systems",
+    outcome: "Capture, qualify, and convert high-ticket enquiries 24/7 without missed leads.",
+    services: [
       {
         icon: Bot,
-        title: "CRM Setup & AI Automation",
+        title: "CRM Pipelines & WhatsApp AI Automation",
         description:
-          "CRM setup and automated follow-ups that help your team manage leads, reduce manual work and prevent missed enquiries.",
+          "Automated Lead-to-WhatsApp routing, instant 24/7 AI enquiry responses, and structured CRM follow-ups that turn clicks into booked deals.",
         href: "/crm-ai-automation",
-        badge: "Workflows & Follow-ups",
+        badge: "AI & CRM Funnels",
       },
       {
-        icon: Wrench,
-        title: "Website Maintenance & Support",
+        icon: Building2,
+        title: "Hotel & Shortlet Direct Booking + AI Concierge",
         description:
-          "Ongoing website maintenance, backups, security updates, monitoring and technical support, with a clearly defined service level.",
-        href: "/website-maintenance",
-        badge: "24/7 SLA Support",
-      },
-    ],
-  },
-  {
-    id: "brand",
-    number: "Division C",
-    title: "Brand & Business Intelligence",
-    outcome: "Present a credible, authoritative brand and make informed strategic decisions.",
-    services: [
-      {
-        icon: Award,
-        title: "Corporate Branding & Identity",
-        description:
-          "Distinctive logo systems, corporate brand guidelines, stationery, and investor pitch decks that position you as an industry authority.",
-        href: "/corporate-branding",
-        badge: "Brand Identity",
-      },
-      {
-        icon: LineChart,
-        title: "Market & Competitor Research",
-        description:
-          "Competitor analysis, customer research and market insights to inform pricing, positioning and marketing decisions.",
-        href: "/market-research",
-        badge: "Market Intelligence",
-      },
-      {
-        icon: Palette,
-        title: "Content Creation & Copywriting",
-        description:
-          "Commercial messaging, technical copywriting, and high-converting sales assets that clearly articulate your value proposition.",
-        href: "/content-creation",
-        badge: "Commercial Copy",
+          "Commission-free Paystack booking websites paired with 24/7 WhatsApp AI concierges that quote rooms and collect deposits automatically.",
+        href: "/hospitality",
+        badge: "0% OTA Commission",
       },
     ],
   },
   {
-    id: "compliance",
-    number: "Division D",
-    title: "Business Setup & Compliance",
-    outcome: "Help businesses formalise and maintain their legal and regulatory operations.",
+    id: "growth",
+    number: "Pillar 03",
+    title: "SEO Dominance & Paid Ad Funnels",
+    outcome: "Turn Google Search and Meta/Google Ads into a predictable 24/7 inbound pipeline.",
     services: [
       {
-        icon: FileCheck2,
-        title: "CAC Business Registration",
+        icon: Search,
+        title: "SEO & Google Business Profile Dominance",
         description:
-          "CAC registration and clearly specified compliance support, with official documentation and transparent filing timelines.",
-        href: "/cac-registration",
-        badge: "CAC Incorporation",
+          "Technical SEO, high-intent Nigerian content, and weekly Google Maps (GBP) optimization so buyers find you first on Google.",
+        href: "/seo",
+        badge: "Search Dominance",
       },
       {
-        icon: FileCheck2,
-        title: "Tax Filing & Statutory Compliance",
+        icon: Megaphone,
+        title: "High-ROI Meta & Google Paid Ad Funnels",
         description:
-          "TIN registration, VAT/CIT filing preparation, and structured annual compliance assistance with statutory guidelines.",
-        href: "/cac-registration",
-        badge: "Tax & Filings",
+          "Conversion-tracked Facebook, Instagram, and Google Search campaigns engineered specifically for real estate, hospitality, and B2B sales.",
+        href: "/advertising",
+        badge: "Paid Acquisition",
+      },
+      {
+        icon: Share2,
+        title: "Conversion-Focused Social Media Retainers",
+        description:
+          "Structured weekly content, short-form Reels, and active DM-to-WhatsApp lead routing built for brand authority and direct sales.",
+        href: "/social-media-management",
+        badge: "Monthly Retainer",
       },
     ],
   },
@@ -208,13 +144,13 @@ export function Services() {
         {/* Section Header */}
         <div className="max-w-3xl">
           <div className="text-xs font-semibold uppercase tracking-wider text-accent mb-3">
-            03 — Strategic Capabilities
+            03 — Core Specialist Capabilities
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-foreground leading-[1.15]">
-            Four divisions. One growth partner.
+            Three specialist pillars. Built for revenue.
           </h2>
           <p className="mt-4 text-base md:text-lg text-muted-foreground leading-relaxed font-sans">
-            We don’t offer 13 disconnected services. We organise our capabilities around four core business outcomes: attracting customers, engineering infrastructure, establishing authority, and maintaining compliance.
+            Instead of spreading thin across generic agency services, we specialize in three interconnected revenue engines: custom web &amp; mobile engineering, Lead-to-WhatsApp AI sales automation, and Google SEO &amp; paid ad funnels.
           </p>
         </div>
 
@@ -229,7 +165,7 @@ export function Services() {
                 : "bg-card border border-border text-muted-foreground hover:text-foreground"
             }`}
           >
-            All Divisions (13 Services)
+            All Core Pillars
           </button>
           {serviceDivisions.map((div) => (
             <button

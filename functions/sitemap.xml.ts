@@ -1,31 +1,26 @@
-// Dynamic sitemap.xml combining all public static routes + live published D1 blog posts
+// Dynamic sitemap.xml combining focused specialist static routes + live published D1 blog posts
 interface Env {
   DB: D1Database;
 }
 
 const STATIC_ROUTES: { path: string; priority: string; changefreq: string }[] = [
   { path: "/", priority: "1.0", changefreq: "weekly" },
+  // Core Specialist Pillars
   { path: "/software-development/", priority: "0.95", changefreq: "weekly" },
   { path: "/ecommerce/", priority: "0.9", changefreq: "weekly" },
+  { path: "/crm-ai-automation/", priority: "0.9", changefreq: "weekly" },
+  { path: "/seo/", priority: "0.9", changefreq: "weekly" },
+  { path: "/advertising/", priority: "0.9", changefreq: "weekly" },
+  { path: "/social-media-management/", priority: "0.85", changefreq: "weekly" },
+  // High-Ticket Verticals
   { path: "/real-estate/", priority: "0.9", changefreq: "weekly" },
-  { path: "/real-estate-agents/", priority: "0.9", changefreq: "weekly" },
+  { path: "/real-estate-agents/", priority: "0.85", changefreq: "weekly" },
   { path: "/hospitality/", priority: "0.9", changefreq: "weekly" },
   { path: "/hotels/", priority: "0.85", changefreq: "weekly" },
   { path: "/shortlets/", priority: "0.85", changefreq: "weekly" },
-  { path: "/seo/", priority: "0.9", changefreq: "weekly" },
-  { path: "/advertising/", priority: "0.9", changefreq: "weekly" },
-  { path: "/social-media-management/", priority: "0.9", changefreq: "weekly" },
-  { path: "/crm-ai-automation/", priority: "0.85", changefreq: "weekly" },
-  { path: "/video-production/", priority: "0.85", changefreq: "monthly" },
-  { path: "/corporate-branding/", priority: "0.85", changefreq: "monthly" },
-  { path: "/cac-registration/", priority: "0.85", changefreq: "monthly" },
-  { path: "/content-creation/", priority: "0.8", changefreq: "monthly" },
-  { path: "/influencer-marketing/", priority: "0.8", changefreq: "monthly" },
-  { path: "/local-marketing/", priority: "0.85", changefreq: "monthly" },
-  { path: "/market-research/", priority: "0.8", changefreq: "monthly" },
-  { path: "/website-maintenance/", priority: "0.8", changefreq: "monthly" },
-  { path: "/website-promo/", priority: "0.9", changefreq: "weekly" },
-  { path: "/web-app-promo/", priority: "0.9", changefreq: "weekly" },
+  // Promos & Free SEO Tool
+  { path: "/website-promo/", priority: "0.85", changefreq: "weekly" },
+  { path: "/web-app-promo/", priority: "0.85", changefreq: "weekly" },
   { path: "/invoice/", priority: "0.9", changefreq: "weekly" },
   // City Local SEO Pages
   { path: "/web-development-lagos/", priority: "0.9", changefreq: "weekly" },
@@ -37,13 +32,16 @@ const STATIC_ROUTES: { path: string; priority: string; changefreq: string }[] = 
   { path: "/solutions/logistics-dispatch-software/", priority: "0.9", changefreq: "weekly" },
   { path: "/solutions/school-erp-cbt-software/", priority: "0.9", changefreq: "weekly" },
   { path: "/solutions/ecommerce-mobile-apps-nigeria/", priority: "0.9", changefreq: "weekly" },
-  // Blog Index & Seeded High-ROI Articles
+  // Blog Index & High-ROI Nigerian SEO Articles
   { path: "/blog/", priority: "0.9", changefreq: "daily" },
   { path: "/blog/cost-of-building-a-website-in-nigeria-2026/", priority: "0.85", changefreq: "monthly" },
   { path: "/blog/cost-of-building-a-mobile-app-in-nigeria/", priority: "0.85", changefreq: "monthly" },
   { path: "/blog/social-media-management-prices-nigeria/", priority: "0.85", changefreq: "monthly" },
   { path: "/blog/cac-registration-cost-nigeria-business-name-vs-ltd/", priority: "0.85", changefreq: "monthly" },
   { path: "/blog/hotel-direct-booking-website-vs-booking-com-nigeria/", priority: "0.85", changefreq: "monthly" },
+  { path: "/blog/whatsapp-crm-ai-sales-automation-setup-nigeria/", priority: "0.85", changefreq: "monthly" },
+  { path: "/blog/meta-google-ads-agency-real-estate-lagos-abuja/", priority: "0.85", changefreq: "monthly" },
+  { path: "/blog/google-business-profile-local-seo-nigeria/", priority: "0.85", changefreq: "monthly" },
   // Legal
   { path: "/privacy-policy/", priority: "0.4", changefreq: "yearly" },
   { path: "/terms/", priority: "0.4", changefreq: "yearly" },
@@ -64,7 +62,6 @@ export async function onRequestGet(context: EventContext<Env, any, any>) {
     })
   );
 
-  // Append any newly published D1 blog posts created via the Admin Dashboard
   try {
     const dbPosts = await env.DB.prepare(
       "SELECT slug, updated_at, published_at FROM blog_posts WHERE status = 'published' ORDER BY published_at DESC"
@@ -84,7 +81,7 @@ export async function onRequestGet(context: EventContext<Env, any, any>) {
       }
     }
   } catch {
-    // Fallback cleanly to static routes if table doesn't exist yet
+    // Fallback cleanly to static routes
   }
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

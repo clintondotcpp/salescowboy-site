@@ -20,12 +20,12 @@ const Hero = () => {
            
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[4.25rem] font-extrabold tracking-tight text-foreground leading-[1.1]">
-              We help businesses get customers, operate smarter and{" "}
-              <span className="text-accent">grow.</span>
+              Automated sales systems, web &amp; mobile apps that{" "}
+              <span className="text-accent">close deals.</span>
             </h1>
 
             <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed font-sans">
-              From advertising and websites to custom software and AI automation, Sales Cowboy helps businesses attract customers and build the systems to serve them.
+              We engineer Lead-to-WhatsApp AI sales systems, custom web &amp; mobile platforms, and Google SEO &amp; paid ad funnels for high-ticket Nigerian businesses in Real Estate, Hospitality, E-Commerce, and Logistics.
             </p>
 
             <div className="mt-8 flex flex-col sm:flex-row gap-3">

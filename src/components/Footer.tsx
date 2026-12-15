@@ -5,16 +5,14 @@ import Link from "next/link";
 import { Facebook, Instagram, MessageCircle, Phone, MapPin, Mail, ShieldCheck } from "lucide-react";
 
 const divisions = [
-  { href: "/advertising", label: "Paid Ads (Meta, Google, TikTok)" },
-  { href: "/software-development", label: "Websites & Custom Software" },
+  { href: "/software-development", label: "Custom Web & Mobile Apps" },
   { href: "/ecommerce", label: "E-Commerce Online Stores" },
-  { href: "/real-estate", label: "Real Estate Websites & Portals" },
-  { href: "/hospitality", label: "Hospitality (Hotels & Shortlets)" },
+  { href: "/crm-ai-automation", label: "Lead-to-WhatsApp AI & CRM" },
+  { href: "/hospitality", label: "Hospitality Direct Booking & AI" },
+  { href: "/real-estate", label: "Real Estate & PropTech Portals" },
   { href: "/seo", label: "SEO & Local Search Dominance" },
-  { href: "/crm-ai-automation", label: "CRM & AI Workflow Automation" },
-  { href: "/video-production", label: "Real Estate & Commercial Video" },
-  { href: "/corporate-branding", label: "Corporate Brand Identity" },
-  { href: "/cac-registration", label: "CAC Registration & Compliance" },
+  { href: "/advertising", label: "Meta & Google Paid Ad Funnels" },
+  { href: "/social-media-management", label: "Social Media Management" },
 ];
 
 const companyLinks = [

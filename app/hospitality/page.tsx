@@ -66,15 +66,15 @@ export default function HospitalityPackagesPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-background text-foreground antialiased selection:bg-accent selection:text-white">
+    <div className="min-h-screen bg-[#F4F3EB] text-[#111111] antialiased selection:bg-[#F5D01E] selection:text-[#111111]">
       <Header />
 
-      <main className="pt-28 pb-24 md:pt-36 md:pb-32">
+      <main className="pt-32 pb-24 md:pt-36 md:pb-32">
         {/* TOP NOTICE & PDF BROCHURE DOWNLOAD BAR */}
         <div className="container mx-auto px-4 max-w-5xl mb-10">
-          <div className="rounded-2xl border border-border bg-card/80 px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xs">
-            <div className="flex items-center gap-3 text-xs sm:text-sm font-medium text-foreground">
-              <span className="w-2.5 h-2.5 rounded-full bg-accent shrink-0 animate-pulse" />
+          <div className="rounded-2xl border-2 border-[#111111] bg-white px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-[4px_4px_0px_#111111]">
+            <div className="flex items-center gap-3 text-xs sm:text-sm font-semibold text-[#111111]">
+              <span className="w-3 h-3 rounded-full bg-[#F5D01E] border border-[#111111] shrink-0" />
               <span>
                 <strong>2026 Hospitality Rate Card:</strong> Verified digital booking &amp; occupancy systems for Nigerian hotels &amp; shortlets.
               </span>
@@ -82,9 +82,9 @@ export default function HospitalityPackagesPage() {
             <a
               href="/Sales-Cowboy-Hospitality-Packages.pdf"
               download="Sales-Cowboy-Hospitality-Packages.pdf"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-secondary hover:bg-secondary/80 text-foreground text-xs sm:text-sm font-bold border border-border transition-all shrink-0"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#F5D01E] hover:bg-[#111111] hover:text-[#F4F3EB] text-[#111111] text-xs font-black uppercase tracking-wider border-2 border-[#111111] transition-all shrink-0"
             >
-              <FileDown className="w-4 h-4 text-accent" />
+              <FileDown className="w-4 h-4" />
               <span>Download PDF Brochure</span>
             </a>
           </div>
@@ -92,59 +92,59 @@ export default function HospitalityPackagesPage() {
 
         {/* HERO SECTION - BIG FONTS & BIG SPACING */}
         <div className="container mx-auto px-4 max-w-5xl text-center space-y-6">
-          <div className="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-accent">
+          <div className="inline-flex items-center rounded-full border-2 border-[#111111] bg-[#F5D01E] px-4 py-1.5 text-xs font-black uppercase tracking-wider text-[#111111] shadow-[3px_3px_0px_#111111]">
             FOR HOTELS, BOUTIQUE RESORTS &amp; SERVICED APARTMENTS
           </div>
 
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-foreground leading-[1.12]">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black uppercase tracking-tight text-[#111111] leading-[1.04]">
             Direct Booking, AI Automation &amp; Occupancy Systems
           </h1>
 
-          <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-normal">
+          <p className="text-lg sm:text-xl md:text-2xl text-[#4A4943] max-w-3xl mx-auto leading-relaxed font-medium">
             Stop losing high-paying guests to slow WhatsApp replies, empty mid-week rooms, and 20% OTA commissions. Choose your direct booking infrastructure or monthly growth engine below.
           </p>
 
           {/* Quick Value Proof Strip */}
-          <div className="pt-4 flex flex-wrap items-center justify-center gap-x-10 gap-y-3 text-xs sm:text-sm font-semibold text-muted-foreground">
-            <span className="inline-flex items-center gap-2">
-              <ShieldCheck className="w-4 h-4 text-accent" />
+          <div className="pt-4 flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm font-bold text-[#111111]">
+            <span className="inline-flex items-center gap-2 rounded-full border-2 border-[#111111] bg-white px-4 py-1.5 shadow-[2px_2px_0px_#111111]">
+              <ShieldCheck className="w-4 h-4 text-[#B45309]" />
               One-Time License Ownership (No Monthly Software Tax)
             </span>
-            <span className="inline-flex items-center gap-2">
-              <Clock className="w-4 h-4 text-accent" />
+            <span className="inline-flex items-center gap-2 rounded-full border-2 border-[#111111] bg-white px-4 py-1.5 shadow-[2px_2px_0px_#111111]">
+              <Clock className="w-4 h-4 text-[#B45309]" />
               7 to 14 Day Turnaround
             </span>
-            <span className="inline-flex items-center gap-2">
-              <TrendingUp className="w-4 h-4 text-accent" />
+            <span className="inline-flex items-center gap-2 rounded-full border-2 border-[#111111] bg-white px-4 py-1.5 shadow-[2px_2px_0px_#111111]">
+              <TrendingUp className="w-4 h-4 text-[#B45309]" />
               0% Commission Direct to Your Bank
             </span>
           </div>
 
           {/* AUDIENCE TOGGLE SWITCHER - CLEAN, PROMINENT, SPACIOUS */}
           <div className="pt-8 flex justify-center">
-            <div className="inline-flex p-1.5 rounded-2xl bg-secondary border border-border shadow-xs">
+            <div className="inline-flex p-1.5 rounded-full bg-white border-2 border-[#111111] shadow-[4px_4px_0px_#111111]">
               <button
                 type="button"
                 onClick={() => setAudience("hotels")}
-                className={`flex items-center gap-2.5 px-6 py-3.5 rounded-xl text-sm sm:text-base font-bold transition-all cursor-pointer ${
+                className={`flex items-center gap-2.5 px-6 py-3 rounded-full text-sm font-black uppercase tracking-wider transition-all cursor-pointer ${
                   audience === "hotels"
-                    ? "bg-card text-foreground shadow-sm"
-                    : "text-muted-foreground hover:text-foreground"
+                    ? "bg-[#111111] text-[#F5D01E]"
+                    : "text-[#111111] hover:bg-[#F4F3EB]"
                 }`}
               >
-                <Hotel className="w-4 h-4 text-accent" />
+                <Hotel className="w-4 h-4" />
                 <span>For Hotels &amp; Resorts</span>
               </button>
               <button
                 type="button"
                 onClick={() => setAudience("shortlets")}
-                className={`flex items-center gap-2.5 px-6 py-3.5 rounded-xl text-sm sm:text-base font-bold transition-all cursor-pointer ${
+                className={`flex items-center gap-2.5 px-6 py-3 rounded-full text-sm font-black uppercase tracking-wider transition-all cursor-pointer ${
                   audience === "shortlets"
-                    ? "bg-card text-foreground shadow-sm"
-                    : "text-muted-foreground hover:text-foreground"
+                    ? "bg-[#111111] text-[#F5D01E]"
+                    : "text-[#111111] hover:bg-[#F4F3EB]"
                 }`}
               >
-                <KeyRound className="w-4 h-4 text-accent" />
+                <KeyRound className="w-4 h-4" />
                 <span>For Shortlets &amp; Airbnbs</span>
               </button>
             </div>

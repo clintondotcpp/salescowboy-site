@@ -109,15 +109,15 @@ export async function onRequestGet(context: EventContext<Env, any, any>) {
   <meta property="og:url" content="${canonical}" />
   <script type="application/ld+json">${articleJsonLd}</script>
   <style>
-    body { margin:0; font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif; background:#FAF7F2; color:#2E1C10; }
-    header { background:#FFFFFF; border-bottom:1px solid #E6DDD0; padding:16px 24px; display:flex; justify-content:space-between; align-items:center; }
-    header a { color:#2E1C10; text-decoration:none; font-weight:700; }
-    main { max-width:820px; margin:40px auto; padding:36px 28px; background:#FFFFFF; border:1px solid #E6DDD0; border-radius:14px; }
-    .badge { display:inline-block; background:#FEF3C7; color:#B45309; padding:4px 12px; border-radius:999px; font-size:12px; font-weight:700; text-transform:uppercase; }
-    h1 { font-size:2.1rem; line-height:1.2; margin:14px 0 12px; font-weight:900; }
-    .meta { font-size:13px; color:#6E5A4F; margin-bottom:24px; padding-bottom:16px; border-bottom:1px solid #E6DDD0; }
-    .cta { margin-top:36px; background:#0F172A; color:#FFFFFF; padding:24px; border-radius:12px; text-align:center; }
-    .cta a { display:inline-block; margin-top:12px; background:#D97706; color:#FFFFFF; padding:10px 22px; border-radius:8px; text-decoration:none; font-weight:700; }
+    body { margin:0; font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif; background:#F4F3EB; color:#111111; }
+    header { background:#F4F3EB; border-bottom:2px solid #111111; padding:16px 24px; display:flex; justify-content:space-between; align-items:center; }
+    header a { color:#111111; text-decoration:none; font-weight:800; text-transform:uppercase; font-size:13px; letter-spacing:0.04em; }
+    main { max-width:820px; margin:40px auto; padding:40px 32px; background:#FFFFFF; border:2px solid #111111; border-radius:24px; box-shadow:6px 6px 0px #111111; }
+    .badge { display:inline-block; background:#F5D01E; color:#111111; border:1px solid #111111; padding:5px 14px; border-radius:999px; font-size:12px; font-weight:900; text-transform:uppercase; }
+    h1 { font-size:2.2rem; line-height:1.12; margin:16px 0 12px; font-weight:900; color:#111111; }
+    .meta { font-size:13px; color:#787770; margin-bottom:24px; padding-bottom:16px; border-bottom:2px solid rgba(17,17,17,0.12); font-weight:600; }
+    .cta { margin-top:40px; background:#111111; color:#F4F3EB; padding:28px; border-radius:20px; border:2px solid #111111; box-shadow:6px 6px 0px #F5D01E; text-align:center; }
+    .cta a { display:inline-block; margin-top:14px; background:#F5D01E; color:#111111; padding:12px 24px; border-radius:999px; text-decoration:none; font-weight:900; text-transform:uppercase; font-size:13px; }
   </style>
 </head>
 <body>
@@ -152,3 +152,4 @@ export async function onRequestGet(context: EventContext<Env, any, any>) {
     return staticRes;
   }
 }
+

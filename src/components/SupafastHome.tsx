@@ -9,54 +9,55 @@ import {
   Plus,
   Minus,
   Star,
-  Sparkles,
-  PhoneCall,
+  Zap,
+  ShieldCheck,
+  TrendingUp,
 } from "lucide-react";
 
 const WHATSAPP_URL =
-  "https://wa.me/2348104933232?text=Hi%20Sales%20Cowboy!%20I%20want%20to%20book%20a%20discovery%20call%20for%20my%20business.";
+  "https://wa.me/2348104933232?text=Hi%20Sales%20Cowboy!%20I%20want%20to%20discuss%20a%20digital%20project%20for%20my%20business.";
 
 const PORTFOLIO_SITES = [
   {
     name: "Consilietal Realty",
-    headline: "LUXURY REAL ESTATE PORTAL BUILT TO CONVERT LAGOS & DIASPORA BUYERS",
+    headline: "LUXURY REAL ESTATE PORTAL FOR LAGOS & DIASPORA BUYERS",
     image: "/portfolio/consilietal-realty.jpg",
-    tags: ["REAL ESTATE", "WEB DESIGN", "LEAD FUNNEL"],
+    tags: ["REAL ESTATE", "WEB PORTAL", "LEAD FUNNEL"],
     href: "/solutions/real-estate-proptech-apps/",
   },
   {
     name: "Busymann.com",
-    headline: "HIGH-SPEED E-COMMERCE STORE FOR GAME CONTROLLERS & SMART GEAR",
+    headline: "FAST E-COMMERCE STORE FOR GAME CONTROLLERS & SMART GEAR",
     image: "/portfolio/busymann.jpg",
     tags: ["E-COMMERCE", "PAYSTACK", "NEXT.JS"],
     href: "/solutions/ecommerce-mobile-apps-nigeria/",
   },
   {
     name: "MRO Mall",
-    headline: "COOKWARE & KITCHEN APPLIANCES STORE WITH WHATSAPP CHECKOUT",
+    headline: "COOKWARE & KITCHEN APPLIANCES STORE WITH WHATSAPP ORDERS",
     image: "/portfolio/mro-mall.jpg",
     tags: ["ONLINE STORE", "CATALOG", "WHATSAPP"],
     href: "/ecommerce/",
   },
   {
     name: "Atep Solar Solutions",
-    headline: "CLEAN ENERGY & SOLAR INSTALLATION LEAD GENERATION WEBSITE",
+    headline: "CLEAN ENERGY & SOLAR INSTALLATION LEAD GENERATION SITE",
     image: "/portfolio/atep-solar.jpg",
     tags: ["SOLAR ENERGY", "LOCAL SEO", "WEB BUILD"],
     href: "/seo/",
   },
   {
     name: "Teo Biggs Construction",
-    headline: "EXECUTIVE WEB PRESENCE FOR A LEADING LEKKI CONSTRUCTION FIRM",
+    headline: "CORPORATE WEB PRESENCE FOR A LEKKI CONSTRUCTION FIRM",
     image: "/portfolio/teo-biggs.jpg",
-    tags: ["CONSTRUCTION", "SEO", "LAGOS"],
+    tags: ["CONSTRUCTION", "LOCAL SEO", "LAGOS"],
     href: "/web-development-lagos/",
   },
   {
     name: "Teekeh Trips Ltd",
-    headline: "ELITE GLOBAL MOBILITY, VISAS & CURATED TRAVEL BOOKING SITE",
+    headline: "GLOBAL MOBILITY, VISAS & CURATED TRAVEL BOOKING PORTAL",
     image: "/portfolio/teekeh-trips.jpg",
-    tags: ["TRAVEL", "CONVERSION UI", "DEVELOPMENT"],
+    tags: ["TRAVEL", "BOOKING UI", "DEVELOPMENT"],
     href: "/software-development/",
   },
   {
@@ -71,61 +72,53 @@ const PORTFOLIO_SITES = [
 const CORE_PILLARS = [
   {
     id: "engineering",
-    label: "WEB & MOBILE APPS",
+    label: "01. WEB & MOBILE APPS",
     summary:
-      "Websites, Paystack e-commerce stores, and React Native mobile apps that actually convert — not just look good.",
+      "Custom Next.js websites, Paystack e-commerce stores, and React Native Android/iOS apps engineered in-house for Real Estate, Logistics, Schools, and Retail.",
     image: "/portfolio/consilietal-realty.jpg",
-    caption: "Consilietal Realty — Luxury Real Estate Platform",
+    caption: "Consilietal Realty — Lagos Real Estate Portal",
     href: "/software-development/",
   },
   {
     id: "automation",
-    label: "WHATSAPP AI & CRM",
+    label: "02. WHATSAPP AI & CRM",
     summary:
-      "Automated Lead-to-WhatsApp sales pipelines and 24/7 AI booking concierges so no high-ticket buyer ever waits.",
+      "Automated Lead-to-WhatsApp pipelines and 24/7 AI booking concierges that answer buyer questions in 3 seconds, qualify budgets, and send Paystack links automatically.",
     image: "/portfolio/teekeh-trips.jpg",
-    caption: "Automated Enquiry & Booking Conversion Flows",
+    caption: "Automated Enquiry & Booking Conversion Systems",
     href: "/crm-ai-automation/",
   },
   {
     id: "seo",
-    label: "SEO & PAID FUNNELS",
+    label: "03. SEO & PAID AD FUNNELS",
     summary:
-      "Google Search, Local Maps (GBP), and Meta/Google ad funnels engineered to turn your site into a 24/7 inbound engine.",
+      "Technical Google SEO, weekly Google Business Profile (GBP) management, and conversion-tracked Meta & Google Ads built to bring qualified Nigerian & diaspora buyers daily.",
     image: "/portfolio/teo-biggs.jpg",
     caption: "Teo Biggs Construction — Ranked for Lekki Searches",
     href: "/seo/",
   },
 ];
 
-const SPRINT_STEPS = [
+const DELIVERY_STEPS = [
   {
-    tab: "DAY 1",
     num: "01",
-    title: "STRATEGY & SCOPE",
-    body: "We map your Nigerian buyer journey, offers, Paystack/WhatsApp flow, and exact SEO keywords before a single pixel is pushed.",
-    sub: "Your product, audience, competitors, and conversion goals — locked in a fixed proposal.",
+    title: "BLUEPRINT & FIXED QUOTE",
+    body: "We map your offer, payment rails, user roles, and SEO targets into a fixed Naira milestone proposal within 24 hours.",
   },
   {
-    tab: "DAYS 2–4",
     num: "02",
-    title: "COPY & WIREFRAMES",
-    body: "Sharp, objection-crushing copywriting paired with high-contrast UI screens designed to make your business look like the category leader.",
-    sub: "Zero generic templates. Every section answers what high-ticket buyers ask before paying.",
+    title: "INTERFACE & SALES COPY",
+    body: "We design crisp, mobile-first screens and direct Nigerian-market copy that answers buyer objections before they call.",
   },
   {
-    tab: "WEEK 2",
     num: "03",
-    title: "ENGINEERING SPRINT",
-    body: "Clean Next.js, React Native, and PostgreSQL development with Paystack checkout, admin CMS, and automated WhatsApp lead routing.",
-    sub: "Weekly live staging links so you test every screen directly on your phone.",
+    title: "IN-HOUSE ENGINEERING",
+    body: "Our engineers build on Next.js, React Native, and PostgreSQL with Paystack, WhatsApp API, and weekly live staging links.",
   },
   {
-    tab: "WEEK 3–4",
     num: "04",
-    title: "SEO, QA & LAUNCH",
-    body: "Technical SEO, Google Search Console indexing, LocalBusiness schema, speed tuning (95+ Lighthouse), and live production handover.",
-    sub: "100% source code and domain ownership transferred to your team.",
+    title: "LAUNCH, SEO & HANDOVER",
+    body: "We deploy to production, connect Google Search Console, train your team, and hand over 100% of your code and accounts.",
   },
 ];
 
@@ -134,7 +127,7 @@ const TESTIMONIALS = [
     name: "Drenopav Floors",
     role: "Industrial & Decorative Flooring, Lagos",
     quote:
-      "Sales Cowboy rebuilt our online presence and local Google SEO in a 10-day sprint. We hit #1 for Lagos flooring searches and generated ₦18M+ in inbound commercial pipeline within 90 days.",
+      "Sales Cowboy rebuilt our website and local Google SEO in a 10-day sprint. We hit #1 for Lagos flooring searches and generated ₦18M+ in inbound commercial pipeline within 90 days.",
     metric: "#1 Google Rank • ₦18M+ Pipeline",
   },
   {
@@ -149,66 +142,63 @@ const TESTIMONIALS = [
     role: "E-Commerce & Smart Tech Retail",
     quote:
       "Fast turnaround, zero outsourced excuses, and clean Paystack checkout that works flawlessly on mobile. Customers order directly without asking 20 questions first.",
-    metric: "Blazing Mobile Checkout",
+    metric: "Instant Mobile Paystack Checkout",
   },
 ];
 
 const FAQS = [
   {
-    q: "HOW FAST CAN YOU LAUNCH OUR WEBSITE OR APP?",
-    a: "Focused business websites and landing sprints launch in 7 to 14 days. Custom web applications, e-commerce stores, and React Native mobile apps deliver in 3 to 6 weeks with weekly live staging previews.",
+    q: "HOW LONG DOES IT TAKE TO DELIVER A WEBSITE OR APP?",
+    a: "Corporate websites and launch bundles take 7 to 14 days. E-commerce stores, custom web applications, and React Native mobile apps deliver in 3 to 6 weeks with weekly staging previews.",
   },
   {
-    q: "DO WE OWN 100% OF THE CODE, DOMAIN & DATA?",
-    a: "Yes — 100%. Every domain, cloud account, GitHub repository, and database belongs exclusively to your company upon milestone completion. Zero vendor lock-in.",
+    q: "DO WE OWN 100% OF OUR SOURCE CODE, DOMAIN & DATA?",
+    a: "Yes — 100%. Every domain, cloud account, GitHub repository, and database is transferred to your company upon completion. You are never locked into us.",
   },
   {
-    q: "DO YOU INTEGRATE PAYSTACK, MONIEPOINT & WHATSAPP AUTOMATION?",
-    a: "Yes. Every e-commerce store, booking platform, and SaaS app we build supports Nigerian payment rails (Paystack, Flutterwave, Moniepoint, virtual accounts) plus automated Lead-to-WhatsApp routing.",
+    q: "DO YOU INTEGRATE PAYSTACK, MONIEPOINT & WHATSAPP AI?",
+    a: "Yes. Every store, booking engine, and software platform we build supports Nigerian payment rails (Paystack, Moniepoint, virtual accounts) plus automated Lead-to-WhatsApp routing.",
   },
   {
-    q: "CAN YOU HELP US RANK ON GOOGLE & RUN ADS AFTER LAUNCH?",
-    a: "Absolutely. Our monthly SEO & Paid Ad retainers (starting at ₦100k/month) cover keyword-researched blog publishing, weekly Google Business Profile (GBP) management, and conversion-tracked Meta/Google Ads.",
+    q: "HOW DO YOUR MONTHLY SEO & PAID ADS RETAINERS WORK?",
+    a: "Our SEO retainers start at ₦100,000/month and cover 2 SEO blog articles, weekly Google Business Profile (GBP) management, local SEO, and ongoing technical site optimization. Ad spend is paid directly to Meta/Google.",
   },
   {
-    q: "HOW DOES PAYMENT WORK?",
-    a: "Every project is fixed-scope with transparent Naira milestones — typically 50% or 60% mobilization to kick off, and the balance upon staging demo and production handover.",
+    q: "HOW ARE PAYMENTS STRUCTURED?",
+    a: "Every project is fixed-scope with clear Naira milestones — typically 50% or 60% mobilization to kick off, and the balance upon staging approval and live production handover.",
   },
   {
-    q: "WILL OUR TEAM BE ABLE TO UPDATE CONTENT & BLOG POSTS OURSELVES?",
-    a: "Yes. We build clean Admin CMS dashboards so your staff can edit listings, publish SEO blog articles, and track leads without touching a line of code.",
+    q: "CAN OUR STAFF EDIT CONTENT & BLOG POSTS WITHOUT CODING?",
+    a: "Yes. We build clean Admin CMS dashboards so your team can update listings, publish SEO articles, and review customer leads anytime.",
   },
 ];
 
 export default function SupafastHome() {
   const [activePillar, setActivePillar] = useState(0);
-  const [activeStep, setActiveStep] = useState(0);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [showAllWork, setShowAllWork] = useState(false);
 
   const visiblePortfolio = showAllWork ? PORTFOLIO_SITES : PORTFOLIO_SITES.slice(0, 6);
   const currentPillar = CORE_PILLARS[activePillar];
-  const currentStep = SPRINT_STEPS[activeStep];
 
   return (
     <div className="bg-[#F4F3EB] text-[#111111]">
       {/* =================================================================
-          01. HERO SECTION (SUPAFAST EDITORIAL IVORY + YELLOW PILLS)
+          01. HERO SECTION — ORIGINAL SALES COWBOY VOICE + EDITORIAL UI
          ================================================================= */}
       <section className="pt-28 md:pt-36 pb-14 overflow-hidden">
         <div className="container mx-auto px-4 max-w-6xl text-center">
-          {/* Starburst Accent Tag */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-[1.5px] border-[#111111] bg-[#F5D01E] text-[#111111] text-[11px] font-black uppercase tracking-widest mb-6 shadow-[2px_2px_0px_#111111]">
-            <Sparkles className="w-3.5 h-3.5" />
-            Digital Systems &amp; Growth Partner for Nigerian Brands
+            <Zap className="w-3.5 h-3.5" />
+            Sales Cowboy Marketing Solutions &bull; Lagos &amp; Nationwide
           </div>
 
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[4.2rem] font-black uppercase tracking-tight leading-[1.03] text-[#111111] max-w-5xl mx-auto">
-            LAUNCHING, SCALING OR{" "}
-            <span className="text-[#787770]">SELLING TO BIGGER BUYERS?</span>{" "}
-            GET A DIGITAL SYSTEM THAT MATCHES YOUR{" "}
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[4.15rem] font-black uppercase tracking-tight leading-[1.04] text-[#111111] max-w-5xl mx-auto">
+            BUILD THE DIGITAL SYSTEM THAT{" "}
+            <span className="text-[#787770]">ATTRACTS &amp; CLOSES</span>{" "}
+            YOUR BIGGEST{" "}
             <span className="inline-flex items-center gap-2">
-              AMBITION
+              CLIENTS
               <span className="inline-flex items-center justify-center w-9 h-9 md:w-12 md:h-12 rounded-full bg-[#F5D01E] border-2 border-[#111111] text-[#111111] text-xl md:text-2xl shadow-[2px_2px_0px_#111111]">
                 ✦
               </span>
@@ -216,7 +206,7 @@ export default function SupafastHome() {
           </h1>
 
           <p className="mt-6 text-base md:text-lg text-[#4A4943] max-w-2xl mx-auto leading-relaxed font-medium">
-            We engineer high-converting websites, Android &amp; iOS mobile apps, Lead-to-WhatsApp AI sales systems, and Google SEO funnels for Real Estate, Hospitality, E-Commerce &amp; Logistics companies.
+            Custom web &amp; mobile apps, Lead-to-WhatsApp AI sales automation, and Google SEO funnels — engineered in-house for Nigerian Real Estate, Hospitality, E-Commerce &amp; Logistics brands.
           </p>
 
           {/* Dual Pill CTAs */}
@@ -225,16 +215,36 @@ export default function SupafastHome() {
               href="#contact"
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border-2 border-[#111111] bg-[#F5D01E] text-[#111111] text-xs md:text-sm font-black uppercase tracking-wider shadow-[3px_3px_0px_#111111] hover:translate-y-[-2px] transition-all"
             >
-              Book a Call
+              Get a Fixed Proposal
               <ArrowRight className="w-4 h-4" />
             </a>
             <a
               href="#work"
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border-2 border-[#111111] bg-white text-[#111111] text-xs md:text-sm font-black uppercase tracking-wider shadow-[3px_3px_0px_#111111] hover:bg-[#111111] hover:text-white transition-all"
             >
-              Selected Work
+              See Live Work
               <ArrowUpRight className="w-4 h-4" />
             </a>
+          </div>
+
+          {/* Compact Proof Bar */}
+          <div className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-3 max-w-4xl mx-auto">
+            {[
+              { val: "₦50M+", lbl: "Client Pipeline Generated" },
+              { val: "3.8x", lbl: "Average Verified Ad ROAS" },
+              { val: "7–14 Days", lbl: "Standard Website Turnaround" },
+              { val: "100%", lbl: "In-House Code & IP Ownership" },
+            ].map((s) => (
+              <div
+                key={s.lbl}
+                className="rounded-2xl border-2 border-[#111111] bg-white px-4 py-3 text-left shadow-[3px_3px_0px_#111111]"
+              >
+                <div className="text-xl md:text-2xl font-black text-[#111111]">{s.val}</div>
+                <div className="text-[11px] font-bold text-[#6B6A64] uppercase tracking-wide mt-0.5">
+                  {s.lbl}
+                </div>
+              </div>
+            ))}
           </div>
         </div>
 
@@ -258,7 +268,7 @@ export default function SupafastHome() {
                 <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl bg-[#1E1E1E]">
                   <img
                     src={site.image}
-                    alt={`${site.name} website built by Sales Cowboy`}
+                    alt={`${site.name} built by Sales Cowboy Marketing Solutions`}
                     className="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
                   />
                 </div>
@@ -266,121 +276,94 @@ export default function SupafastHome() {
             ))}
           </div>
         </div>
-
-        {/* Trusted Industries / Client Logo Strip */}
-        <div className="container mx-auto px-4 max-w-5xl mt-12 pt-8 border-t border-[#111111]/15 text-center">
-          <p className="text-[11px] font-bold uppercase tracking-widest text-[#787770] mb-5">
-            Trusted by ambitious Nigerian brands across Lagos, Abuja, Port Harcourt &amp; Owerri
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm md:text-base font-black uppercase tracking-tight text-[#111111]/65">
-            <span>CONSILIETAL REALTY</span>
-            <span>BUSYMANN.COM</span>
-            <span>MRO MALL</span>
-            <span>ATEP SOLAR</span>
-            <span>TEO BIGGS</span>
-            <span>TEEKEH TRIPS</span>
-            <span>DRENOPAV FLOORS</span>
-          </div>
-        </div>
       </section>
 
       {/* =================================================================
-          02. ONE-TEAM VALUE STATEMENT
+          02. INTERACTIVE 3 CORE PILLARS ("HOW WE DRIVE REVENUE")
          ================================================================= */}
-      <section className="py-16 md:py-20 border-t border-[#111111]/10">
-        <div className="container mx-auto px-4 max-w-4xl text-center">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight leading-[1.15]">
-            ONE TEAM OWNS THE{" "}
-            <span className="text-[#787770]">STRATEGY, DESIGN AND CODE,</span>{" "}
-            SO YOUR TEAM STAYS FOCUSED ON CLOSING DEALS
-          </h2>
-          <div className="mt-6">
-            <a
-              href={WHATSAPP_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border-2 border-[#111111] bg-[#F5D01E] text-[#111111] text-xs font-black uppercase tracking-wider shadow-[2px_2px_0px_#111111] hover:bg-[#111111] hover:text-[#F5D01E] transition-colors"
-            >
-              <PhoneCall className="w-3.5 h-3.5" />
-              Book a Call
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* =================================================================
-          03. INTERACTIVE "WHAT WE DO" (3 SPECIALIST PILLARS)
-         ================================================================= */}
-      <section id="services" className="py-16 md:py-24">
+      <section id="services" className="py-16 md:py-24 border-t border-[#111111]/10">
         <div className="container mx-auto px-4 max-w-6xl">
-          <h2 className="text-center text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight mb-12">
-            WHAT WE <span className="text-[#787770]">DO</span>
-          </h2>
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <span className="inline-block text-[11px] font-black uppercase tracking-widest text-[#B45309] mb-2">
+              Three Specialist Pillars
+            </span>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight">
+              HOW WE DRIVE <span className="text-[#787770]">REVENUE</span>
+            </h2>
+          </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Selector */}
-            <div className="lg:col-span-3 space-y-2.5">
+            <div className="lg:col-span-4 space-y-3">
               {CORE_PILLARS.map((pillar, idx) => (
                 <button
                   key={pillar.id}
                   type="button"
                   onClick={() => setActivePillar(idx)}
-                  className={`w-full text-left px-4 py-3 rounded-xl border-2 text-xs font-black uppercase tracking-wider transition-all flex items-center justify-between ${
+                  className={`w-full text-left px-5 py-4 rounded-2xl border-2 text-xs font-black uppercase tracking-wider transition-all flex items-center justify-between ${
                     activePillar === idx
-                      ? "border-[#111111] bg-[#111111] text-[#F5D01E] shadow-[3px_3px_0px_#F5D01E]"
-                      : "border-[#111111]/20 bg-white/70 text-[#4A4943] hover:border-[#111111] hover:text-[#111111]"
+                      ? "border-[#111111] bg-[#111111] text-[#F5D01E] shadow-[4px_4px_0px_#F5D01E]"
+                      : "border-[#111111]/25 bg-white text-[#4A4943] hover:border-[#111111] hover:text-[#111111]"
                   }`}
                 >
                   <span>{pillar.label}</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
+                  <ArrowRight className="w-4 h-4" />
                 </button>
               ))}
             </div>
 
-            {/* Center Framed Visual Card */}
-            <div className="lg:col-span-6">
-              <div className="rounded-2xl border-2 border-[#111111] bg-[#111111] p-2.5 shadow-[8px_8px_0px_#111111] -rotate-1 hover:rotate-0 transition-transform duration-300">
-                <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl">
-                  <img
-                    src={currentPillar.image}
-                    alt={currentPillar.caption}
-                    className="w-full h-full object-cover object-top"
-                  />
+            {/* Center + Right Showcase Card */}
+            <div className="lg:col-span-8">
+              <div className="rounded-3xl border-2 border-[#111111] bg-white p-4 sm:p-6 shadow-[6px_6px_0px_#111111] grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                <div className="md:col-span-7 rounded-2xl border-2 border-[#111111] overflow-hidden bg-[#111111]">
+                  <div className="aspect-[16/10] w-full overflow-hidden">
+                    <img
+                      src={currentPillar.image}
+                      alt={currentPillar.caption}
+                      className="w-full h-full object-cover object-top"
+                    />
+                  </div>
                 </div>
-                <div className="pt-2.5 px-2 flex items-center justify-between text-[11px] font-bold text-white/80">
-                  <span>{currentPillar.caption}</span>
-                  <span className="text-[#F5D01E] uppercase">Live Production</span>
+                <div className="md:col-span-5 space-y-4">
+                  <div className="inline-block px-3 py-1 rounded-full bg-[#F5D01E] border border-[#111111] text-[10px] font-black uppercase tracking-wider">
+                    Core Pillar
+                  </div>
+                  <h3 className="text-xl font-black uppercase tracking-tight text-[#111111]">
+                    {currentPillar.label.replace(/^\d+\.\s*/, "")}
+                  </h3>
+                  <p className="text-sm text-[#4A4943] leading-relaxed font-medium">
+                    {currentPillar.summary}
+                  </p>
+                  <Link
+                    href={currentPillar.href}
+                    className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-[#111111] underline decoration-[#F5D01E] decoration-2 underline-offset-4 hover:text-[#B45309]"
+                  >
+                    Explore This Pillar <ArrowUpRight className="w-3.5 h-3.5" />
+                  </Link>
                 </div>
               </div>
-            </div>
-
-            {/* Right Outcome Copy */}
-            <div className="lg:col-span-3 space-y-4">
-              <p className="text-sm md:text-base text-[#2E2D29] font-medium leading-relaxed">
-                {currentPillar.summary}
-              </p>
-              <Link
-                href={currentPillar.href}
-                className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-[#111111] underline decoration-[#F5D01E] decoration-2 underline-offset-4 hover:text-[#B45309]"
-              >
-                Explore {currentPillar.label}
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </Link>
             </div>
           </div>
         </div>
       </section>
 
       {/* =================================================================
-          04. PORTFOLIO SHOWCASE GRID (REAL CLIENT SITES)
+          03. SELECTED WORK PORTFOLIO GRID (ALL 7 LIVE SITES)
          ================================================================= */}
       <section id="work" className="py-16 md:py-24 border-t border-[#111111]/10">
         <div className="container mx-auto px-4 max-w-6xl">
-          <div className="text-center max-w-4xl mx-auto mb-12">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight leading-[1.12]">
-              <span className="text-[#787770]">WEBSITES, LAUNCH PAGES,</span> AND DIGITAL SYSTEMS{" "}
-              <span className="text-[#787770]">FOR TEAMS THAT NEEDED TO</span> LOOK AS SHARP AS THEIR OFFER
-            </h2>
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+            <div>
+              <span className="inline-block text-[11px] font-black uppercase tracking-widest text-[#B45309] mb-2">
+                Selected Client Work
+              </span>
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight leading-[1.08]">
+                BUILT &amp; SHIPPED BY <span className="text-[#787770]">SALES COWBOY</span>
+              </h2>
+            </div>
+            <p className="text-sm text-[#4A4943] max-w-sm font-medium">
+              Real production websites, online stores, and lead platforms deployed for Nigerian businesses.
+            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
@@ -389,7 +372,10 @@ export default function SupafastHome() {
                 key={site.name}
                 className="group rounded-2xl border-2 border-[#111111] bg-white overflow-hidden shadow-[5px_5px_0px_#111111] hover:translate-y-[-3px] transition-all flex flex-col"
               >
-                <Link href={site.href} className="block relative aspect-[16/10] w-full overflow-hidden border-b-2 border-[#111111] bg-[#111111]">
+                <Link
+                  href={site.href}
+                  className="block relative aspect-[16/10] w-full overflow-hidden border-b-2 border-[#111111] bg-[#111111]"
+                >
                   <img
                     src={site.image}
                     alt={site.name}
@@ -422,7 +408,7 @@ export default function SupafastHome() {
                       href={site.href}
                       className="inline-flex items-center gap-1 text-[11px] font-black uppercase text-[#111111] hover:text-[#B45309]"
                     >
-                      Similar Build <ArrowUpRight className="w-3.5 h-3.5" />
+                      View Solution <ArrowUpRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
                 </div>
@@ -437,7 +423,7 @@ export default function SupafastHome() {
                 onClick={() => setShowAllWork(!showAllWork)}
                 className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border-2 border-[#111111] bg-white text-[#111111] text-xs font-black uppercase tracking-wider shadow-[2px_2px_0px_#111111] hover:bg-[#111111] hover:text-white transition-colors"
               >
-                {showAllWork ? "Show Less" : `View All ${PORTFOLIO_SITES.length} Projects`}
+                {showAllWork ? "Show Fewer Projects" : `View All ${PORTFOLIO_SITES.length} Projects`}
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
@@ -446,118 +432,84 @@ export default function SupafastHome() {
       </section>
 
       {/* =================================================================
-          05. DARK NARRATIVE BLOCK ("YOUR BUSINESS GREW. YOUR SITE DID NOT.")
+          04. HIGH-CONTRAST DARK OUTCOME BLOCK (ORIGINAL SALES COWBOY ANGLE)
          ================================================================= */}
-      <section className="py-12 px-4">
-        <div className="container mx-auto max-w-6xl rounded-3xl bg-[#111111] text-white px-6 sm:px-12 py-16 md:py-24 relative overflow-hidden border-2 border-[#111111]">
-          <div className="max-w-2xl mx-auto text-center space-y-5 relative z-10">
+      <section className="py-10 px-4">
+        <div className="container mx-auto max-w-6xl rounded-3xl bg-[#111111] text-white px-6 sm:px-12 py-14 md:py-20 border-2 border-[#111111]">
+          <div className="max-w-3xl mb-12">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#F5D01E] text-[#111111] text-[10px] font-black uppercase tracking-widest mb-4">
+              Why Nigerian Founders Switch To Us
+            </span>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight leading-[1.08]">
-              YOUR BUSINESS GREW.
-              <br />
-              <span className="text-[#9CA3AF]">THE WEBSITE DID NOT.</span>
+              STOP LOSING DEALS TO SLOW SITES,{" "}
+              <span className="text-[#F5D01E]">MISSED WHATSAPP CHATS</span> &amp; 20% MIDDLEMEN.
             </h2>
-            <p className="text-sm sm:text-base text-white/75 leading-relaxed">
-              Your team is closing bigger deals, serving higher-value clients, and expanding across cities — but your online presence still looks like day one.
-            </p>
-            <p className="text-sm sm:text-base text-white font-semibold">
-              That is not just a design problem. It is a trust and revenue problem.
-            </p>
           </div>
 
-          {/* Tilted Supafast-style Yellow Pill Stickers */}
-          <div className="mt-14 flex flex-wrap items-center justify-center gap-3 relative z-10">
-            <span className="px-4 py-2 rounded-full bg-[#F5D01E] text-[#111111] text-[11px] font-black uppercase tracking-wider -rotate-2 shadow-md">
-              Zero Missed WhatsApp Leads
-            </span>
-            <span className="px-4 py-2 rounded-full bg-[#F5D01E] text-[#111111] text-[11px] font-black uppercase tracking-wider rotate-2 shadow-md">
-              Paystack &amp; Virtual Accounts Built-In
-            </span>
-            <span className="px-4 py-2 rounded-full bg-[#F5D01E] text-[#111111] text-[11px] font-black uppercase tracking-wider -rotate-1 shadow-md">
-              Rank #1 On Google Maps &amp; Search
-            </span>
-            <span className="px-4 py-2 rounded-full bg-[#F5D01E] text-[#111111] text-[11px] font-black uppercase tracking-wider rotate-1 shadow-md">
-              100% Source Code &amp; IP Ownership
-            </span>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className="rounded-2xl border border-white/15 bg-[#1B1B1B] p-6 space-y-3">
+              <TrendingUp className="w-6 h-6 text-[#F5D01E]" />
+              <h3 className="text-base font-black uppercase">Direct Paystack Revenue</h3>
+              <p className="text-sm text-white/75 leading-relaxed">
+                Hotels, shortlets, and retail brands keep 100% of every Naira booked online — eliminating 15–20% OTA and marketplace commissions.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-white/15 bg-[#1B1B1B] p-6 space-y-3">
+              <Zap className="w-6 h-6 text-[#F5D01E]" />
+              <h3 className="text-base font-black uppercase">3-Second WhatsApp AI Replies</h3>
+              <p className="text-sm text-white/75 leading-relaxed">
+                In Nigeria, slow replies kill sales. Our WhatsApp AI Concierge answers enquiries 24/7, qualifies buyers, and sends checkout links instantly.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-white/15 bg-[#1B1B1B] p-6 space-y-3">
+              <ShieldCheck className="w-6 h-6 text-[#F5D01E]" />
+              <h3 className="text-base font-black uppercase">One Accountable Team</h3>
+              <p className="text-sm text-white/75 leading-relaxed">
+                No juggling a separate designer, developer, and ad buyer. One in-house team builds your system, ranks it on Google, and hands over 100% IP.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
       {/* =================================================================
-          06. "WHAT YOUR SITE SHOULD BE ANSWERING" PILL STRIP
+          05. TRANSPARENT 3-TIER NAIRA PRICING
          ================================================================= */}
-      <section className="py-12">
+      <section id="pricing" className="py-16 md:py-24">
         <div className="container mx-auto px-4 max-w-6xl">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center mb-7">
-            <div className="md:col-span-6">
-              <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight leading-tight">
-                WHAT YOUR SITE SHOULD BE <span className="text-[#787770]">ANSWERING</span>
-              </h2>
-            </div>
-            <div className="md:col-span-6 text-sm text-[#4A4943] font-medium">
-              Most Nigerian business websites fail because they hide pricing, bury WhatsApp contact, and force buyers to guess why they should trust you.
-            </div>
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <span className="inline-block text-[11px] font-black uppercase tracking-widest text-[#B45309] mb-2">
+              Transparent Naira Packages
+            </span>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight leading-[1.08]">
+              CLEAR PRICING. <span className="text-[#787770]">ZERO GUESSWORK.</span>
+            </h2>
           </div>
 
-          <div className="flex flex-wrap gap-3">
-            <span className="px-5 py-3 rounded-xl border-2 border-[#111111] bg-white text-xs font-black uppercase tracking-wider">
-              ✦ What Do You Actually Deliver?
-            </span>
-            <span className="px-5 py-3 rounded-xl border-2 border-[#111111] bg-[#111111] text-white text-xs font-black uppercase tracking-wider">
-              ✦ Who Have You Built For?
-            </span>
-            <span className="px-5 py-3 rounded-xl border-2 border-[#111111] bg-[#F5D01E] text-[#111111] text-xs font-black uppercase tracking-wider">
-              ✦ How Fast Can We Launch?
-            </span>
-            <span className="px-5 py-3 rounded-xl border-2 border-[#111111] bg-white text-xs font-black uppercase tracking-wider">
-              ✦ How Do Buyers Pay In Naira?
-            </span>
-          </div>
-        </div>
-      </section>
-
-      {/* =================================================================
-          07. 2-CARD SPRINT PRICING ("NOT EVERY TEAM NEEDS THE SAME SIZE SPRINT")
-         ================================================================= */}
-      <section id="pricing" className="py-16 md:py-24 border-t border-[#111111]/10">
-        <div className="container mx-auto px-4 max-w-5xl">
-          <h2 className="text-center text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight leading-[1.08] mb-14">
-            NOT EVERY TEAM NEEDS
-            <br />
-            THE SAME SIZE <span className="text-[#787770]">SPRINT</span>
-          </h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
-            {/* Sprint Card 1 (White / Light) */}
-            <div className="relative rounded-3xl border-2 border-[#111111] bg-white p-7 md:p-8 shadow-[6px_6px_0px_#111111] flex flex-col justify-between">
-              <div className="absolute -top-5 -right-3 w-20 h-20 rounded-full bg-[#F5D01E] border-2 border-[#111111] flex flex-col items-center justify-center text-center rotate-12 shadow-[2px_2px_0px_#111111]">
-                <span className="text-xs font-black leading-none">1-2</span>
-                <span className="text-[9px] font-black uppercase">WEEKS</span>
-              </div>
-
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+            {/* Tier 1 */}
+            <div className="rounded-3xl border-2 border-[#111111] bg-white p-7 shadow-[5px_5px_0px_#111111] flex flex-col justify-between">
               <div>
-                <div className="inline-block px-3.5 py-2 rounded-xl bg-[#111111] text-white text-xs font-black uppercase tracking-wider mb-5">
-                  Growth Website + SEO Sprint
-                </div>
-                <div className="text-3xl md:text-4xl font-black text-[#111111]">
-                  ₦250,000{" "}
-                  <span className="text-xs font-bold text-[#787770] uppercase">
-                    (Starter from ₦75k)
+                <div className="flex items-center justify-between gap-2 mb-4">
+                  <span className="px-3 py-1 rounded-full bg-[#111111] text-white text-[10px] font-black uppercase">
+                    1–2 Weeks
                   </span>
+                  <span className="text-[11px] font-bold text-[#787770] uppercase">Starter from ₦75k</span>
                 </div>
+                <h3 className="text-xl font-black uppercase text-[#111111]">Website + CMS &amp; SEO</h3>
+                <div className="text-3xl font-black text-[#111111] mt-2">₦250,000</div>
                 <p className="text-xs text-[#4A4943] mt-2 pb-5 border-b border-[#111111]/15">
-                  For Nigerian businesses that need an authoritative, fast-loading Next.js website, Google SEO foundation, and WhatsApp lead capture.
+                  Complete corporate website, integrated SEO blog, admin CMS, 2 professional emails, and Google Search Console setup.
                 </p>
-
-                <ul className="mt-5 space-y-3 text-xs sm:text-sm font-medium text-[#1E1E1E]">
+                <ul className="mt-5 space-y-2.5 text-xs sm:text-sm font-medium text-[#1E1E1E]">
                   {[
-                    "Custom mobile-first Next.js website & sharp sales copy",
-                    "Integrated SEO Blog & Admin CMS dashboard",
-                    "WhatsApp lead routing & Paystack checkout ready",
-                    "Technical SEO, sitemap & Google Search Console setup",
-                    "2 professional branded business emails & SSL hosting",
-                    "100% code ownership & 30-day post-launch warranty",
+                    "Custom mobile-first Next.js website",
+                    "Built-in SEO Blog & Admin CMS",
+                    "WhatsApp lead routing & Paystack ready",
+                    "2 professional branded emails & SSL",
+                    "100% source code ownership",
                   ].map((item) => (
-                    <li key={item} className="flex items-start gap-2.5">
+                    <li key={item} className="flex items-start gap-2">
                       <span className="mt-0.5 w-4 h-4 rounded-full bg-[#F5D01E] border border-[#111111] flex items-center justify-center shrink-0">
                         <Check className="w-2.5 h-2.5 text-[#111111] stroke-[3]" />
                       </span>
@@ -566,50 +518,36 @@ export default function SupafastHome() {
                   ))}
                 </ul>
               </div>
-
-              <div className="mt-8">
-                <a
-                  href="https://wa.me/2348104933232?text=Hi%20Sales%20Cowboy!%20I%20want%20to%20book%20the%20Growth%20Website%20%2B%20SEO%20Sprint."
-                  target="_blank"
-                  rel="noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border-2 border-[#111111] bg-[#F4F3EB] text-[#111111] text-xs font-black uppercase tracking-wider hover:bg-[#111111] hover:text-[#F5D01E] transition-colors"
-                >
-                  Book This Sprint <ArrowRight className="w-4 h-4" />
-                </a>
-              </div>
+              <a
+                href="#contact"
+                className="mt-8 w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border-2 border-[#111111] bg-[#F4F3EB] text-[#111111] text-xs font-black uppercase tracking-wider hover:bg-[#111111] hover:text-[#F5D01E] transition-colors"
+              >
+                Start Website Build <ArrowRight className="w-3.5 h-3.5" />
+              </a>
             </div>
 
-            {/* Sprint Card 2 (Dark / Featured) */}
-            <div className="relative rounded-3xl border-2 border-[#111111] bg-[#111111] text-white p-7 md:p-8 shadow-[6px_6px_0px_#F5D01E] flex flex-col justify-between">
-              <div className="absolute -top-5 -right-3 w-20 h-20 rounded-full bg-[#F5D01E] border-2 border-[#111111] text-[#111111] flex flex-col items-center justify-center text-center -rotate-12 shadow-[2px_2px_0px_#111111]">
-                <span className="text-xs font-black leading-none">4-6</span>
-                <span className="text-[9px] font-black uppercase">WEEKS</span>
-              </div>
-
+            {/* Tier 2 (Featured Dark Card) */}
+            <div className="rounded-3xl border-2 border-[#111111] bg-[#111111] text-white p-7 shadow-[6px_6px_0px_#F5D01E] flex flex-col justify-between">
               <div>
-                <div className="inline-block px-3.5 py-2 rounded-xl bg-[#F5D01E] text-[#111111] text-xs font-black uppercase tracking-wider mb-5">
-                  Custom App, ERP &amp; AI System
-                </div>
-                <div className="text-3xl md:text-4xl font-black text-[#F5D01E]">
-                  ₦750,000+{" "}
-                  <span className="text-xs font-bold text-white/60 uppercase">
-                    fixed milestones
+                <div className="flex items-center justify-between gap-2 mb-4">
+                  <span className="px-3 py-1 rounded-full bg-[#F5D01E] text-[#111111] text-[10px] font-black uppercase">
+                    Most Popular &bull; 4–6 Weeks
                   </span>
                 </div>
+                <h3 className="text-xl font-black uppercase text-white">Custom Web / Mobile App &amp; AI</h3>
+                <div className="text-3xl font-black text-[#F5D01E] mt-2">₦750,000+</div>
                 <p className="text-xs text-white/75 mt-2 pb-5 border-b border-white/15">
-                  For founders &amp; teams building Web + Android/iOS Mobile Apps, Real Estate/Affiliate platforms, Logistics PWAs, School ERPs, or 24/7 WhatsApp AI Concierges.
+                  Full-stack Android/iOS mobile apps, E-Commerce stores, Real Estate portals, Logistics PWAs, School ERPs &amp; WhatsApp AI Concierges.
                 </p>
-
-                <ul className="mt-5 space-y-3 text-xs sm:text-sm font-medium text-white/90">
+                <ul className="mt-5 space-y-2.5 text-xs sm:text-sm font-medium text-white/90">
                   {[
-                    "Cross-platform Android & iOS Mobile App (React Native)",
-                    "Custom Web Portal, Multi-Role Admin & PostgreSQL DB",
-                    "Automated Paystack, Virtual Accounts & Split Payouts",
-                    "24/7 WhatsApp AI Concierge & CRM lead automation",
-                    "Google Play & Apple App Store build delivery",
-                    "Dedicated lead engineer, training & 30-day SLA warranty",
+                    "React Native (Android & iOS) or Next.js PWA",
+                    "Multi-role Admin & PostgreSQL database",
+                    "Paystack, virtual accounts & split payouts",
+                    "24/7 WhatsApp AI Concierge & CRM flows",
+                    "Dedicated engineer + 30-day SLA warranty",
                   ].map((item) => (
-                    <li key={item} className="flex items-start gap-2.5">
+                    <li key={item} className="flex items-start gap-2">
                       <span className="mt-0.5 w-4 h-4 rounded-full bg-[#F5D01E] flex items-center justify-center shrink-0">
                         <Check className="w-2.5 h-2.5 text-[#111111] stroke-[3]" />
                       </span>
@@ -618,101 +556,114 @@ export default function SupafastHome() {
                   ))}
                 </ul>
               </div>
-
-              <div className="mt-8">
-                <a
-                  href="https://wa.me/2348104933232?text=Hi%20Sales%20Cowboy!%20I%20want%20a%20proposal%20for%20a%20Custom%20Web%20%2F%20Mobile%20App%20%26%20AI%20System."
-                  target="_blank"
-                  rel="noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border-2 border-[#F5D01E] bg-[#F5D01E] text-[#111111] text-xs font-black uppercase tracking-wider hover:bg-white hover:border-white transition-colors"
-                >
-                  Request Custom Proposal <ArrowRight className="w-4 h-4" />
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <p className="text-center text-xs font-semibold text-[#787770] mt-8">
-            Need Monthly SEO, GBP &amp; Paid Ads? Retainers start at <strong className="text-[#111111]">₦100,000 / month</strong>. Every project is fixed-scope and quoted after a short call.
-          </p>
-        </div>
-      </section>
-
-      {/* =================================================================
-          08. "FAST DOESN'T HAVE TO LOOK RUSHED" STEPPER
-         ================================================================= */}
-      <section className="py-16 md:py-24 border-t border-[#111111]/10">
-        <div className="container mx-auto px-4 max-w-5xl">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-end mb-8">
-            <div className="md:col-span-6">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight leading-tight">
-                FAST <span className="text-[#787770]">DOESN&apos;T HAVE TO LOOK</span> RUSHED
-              </h2>
-            </div>
-            <div className="md:col-span-6 text-sm text-[#4A4943] font-medium">
-              Built for Nigerian founders who cannot wait 6 months for an agency that outsources your code to strangers.
-            </div>
-          </div>
-
-          {/* Pill Step Tabs */}
-          <div className="flex flex-wrap gap-2 mb-5">
-            {SPRINT_STEPS.map((step, idx) => (
-              <button
-                key={step.tab}
-                type="button"
-                onClick={() => setActiveStep(idx)}
-                className={`px-4 py-1.5 rounded-full border-2 border-[#111111] text-[11px] font-black uppercase tracking-wider transition-all ${
-                  activeStep === idx
-                    ? "bg-[#F5D01E] text-[#111111] shadow-[2px_2px_0px_#111111]"
-                    : "bg-white text-[#4A4943] hover:bg-[#111111] hover:text-white"
-                }`}
-              >
-                {step.tab}
-              </button>
-            ))}
-          </div>
-
-          {/* Big Editorial Step Card */}
-          <div className="relative rounded-3xl border-2 border-[#111111] bg-white p-8 md:p-12 shadow-[6px_6px_0px_#111111]">
-            <div className="flex items-start justify-between gap-4">
-              <h3 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-[#111111]">
-                {currentStep.title}
-              </h3>
-              <span className="text-5xl md:text-7xl font-black text-[#111111]/10 leading-none select-none">
-                {currentStep.num}
-              </span>
-            </div>
-            <p className="mt-6 text-base md:text-lg font-bold text-[#111111] max-w-2xl leading-relaxed">
-              {currentStep.body}
-            </p>
-            <p className="mt-3 text-sm text-[#6B6A64] max-w-xl">{currentStep.sub}</p>
-
-            <div className="mt-8 flex items-center justify-between">
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border-2 border-[#111111] bg-[#111111] text-white text-xs font-black uppercase tracking-wider hover:bg-[#F5D01E] hover:text-[#111111] transition-colors"
+                className="mt-8 w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border-2 border-[#F5D01E] bg-[#F5D01E] text-[#111111] text-xs font-black uppercase tracking-wider hover:bg-white hover:border-white transition-colors"
               >
-                Start Day 1 <ArrowRight className="w-3.5 h-3.5" />
+                Request Custom Proposal <ArrowRight className="w-3.5 h-3.5" />
               </a>
-              <div className="hidden sm:flex items-center justify-center w-16 h-16 rounded-full bg-[#F5D01E] border-2 border-[#111111] font-black text-xs rotate-6 shadow-[2px_2px_0px_#111111]">
-                100% IP
+            </div>
+
+            {/* Tier 3 */}
+            <div className="rounded-3xl border-2 border-[#111111] bg-white p-7 shadow-[5px_5px_0px_#111111] flex flex-col justify-between">
+              <div>
+                <div className="flex items-center justify-between gap-2 mb-4">
+                  <span className="px-3 py-1 rounded-full bg-[#111111] text-white text-[10px] font-black uppercase">
+                    Monthly Growth
+                  </span>
+                </div>
+                <h3 className="text-xl font-black uppercase text-[#111111]">SEO, GBP &amp; Paid Ads</h3>
+                <div className="text-3xl font-black text-[#111111] mt-2">
+                  ₦100,000 <span className="text-xs font-bold text-[#787770] uppercase">/ month</span>
+                </div>
+                <p className="text-xs text-[#4A4943] mt-2 pb-5 border-b border-[#111111]/15">
+                  Turn Google Search, Google Maps, and Meta/Google Ads into a steady inbound customer machine every single month.
+                </p>
+                <ul className="mt-5 space-y-2.5 text-xs sm:text-sm font-medium text-[#1E1E1E]">
+                  {[
+                    "2 keyword-researched SEO blog posts / month",
+                    "Weekly Google Business Profile (GBP) updates",
+                    "Local SEO & ongoing on-page optimization",
+                    "Optional Meta & Google Ads management",
+                    "Monthly ranking & lead performance report",
+                  ].map((item) => (
+                    <li key={item} className="flex items-start gap-2">
+                      <span className="mt-0.5 w-4 h-4 rounded-full bg-[#F5D01E] border border-[#111111] flex items-center justify-center shrink-0">
+                        <Check className="w-2.5 h-2.5 text-[#111111] stroke-[3]" />
+                      </span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
+              <a
+                href="#contact"
+                className="mt-8 w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border-2 border-[#111111] bg-[#F4F3EB] text-[#111111] text-xs font-black uppercase tracking-wider hover:bg-[#111111] hover:text-[#F5D01E] transition-colors"
+              >
+                Start Monthly SEO <ArrowRight className="w-3.5 h-3.5" />
+              </a>
             </div>
           </div>
         </div>
       </section>
 
       {/* =================================================================
-          09. DARK TESTIMONIALS SECTION
+          06. CLEAN 4-STEP DELIVERY PROCESS
          ================================================================= */}
-      <section id="case-studies" className="py-12 px-4">
-        <div className="container mx-auto max-w-6xl rounded-3xl bg-[#111111] text-white px-6 sm:px-10 py-14 md:py-20 border-2 border-[#111111]">
-          <div className="max-w-2xl mb-10">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight leading-tight">
-              DON&apos;T BELIEVE <span className="text-[#F5D01E]">US?</span>
-              <br />
-              HERE&apos;S WHAT FOUNDERS ARE <span className="text-[#F5D01E]">SAYING</span>
+      <section className="py-14 md:py-20 border-t border-[#111111]/10">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <div className="mb-10">
+            <span className="inline-block text-[11px] font-black uppercase tracking-widest text-[#B45309] mb-2">
+              How Engagement Works
+            </span>
+            <h2 className="text-3xl sm:text-4xl font-black uppercase tracking-tight">
+              FROM BRIEF TO LIVE <span className="text-[#787770]">IN WEEKS</span>
             </h2>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {DELIVERY_STEPS.map((step) => (
+              <div
+                key={step.num}
+                className="rounded-2xl border-2 border-[#111111] bg-white p-6 shadow-[4px_4px_0px_#111111] flex flex-col justify-between"
+              >
+                <div>
+                  <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#F5D01E] border border-[#111111] text-xs font-black mb-4">
+                    {step.num}
+                  </span>
+                  <h3 className="text-base font-black uppercase tracking-tight text-[#111111] mb-2">
+                    {step.title}
+                  </h3>
+                  <p className="text-sm text-[#4A4943] leading-relaxed">{step.body}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* =================================================================
+          07. CLIENT OUTCOMES (DARK BLOCK)
+         ================================================================= */}
+      <section id="case-studies" className="py-10 px-4">
+        <div className="container mx-auto max-w-6xl rounded-3xl bg-[#111111] text-white px-6 sm:px-10 py-14 md:py-20 border-2 border-[#111111]">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+              <span className="inline-block text-[11px] font-black uppercase tracking-widest text-[#F5D01E] mb-2">
+                Client Outcomes
+              </span>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight">
+                VERIFIED RESULTS ACROSS <span className="text-[#F5D01E]">NIGERIA</span>
+              </h2>
+            </div>
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#F5D01E] text-[#111111] text-xs font-black uppercase tracking-wider hover:bg-white transition-colors self-start"
+            >
+              Chat on WhatsApp <ArrowRight className="w-3.5 h-3.5" />
+            </a>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -739,57 +690,16 @@ export default function SupafastHome() {
               </div>
             ))}
           </div>
-
-          <div className="mt-10 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <div className="text-sm font-black uppercase tracking-wider">
-              LAUNCHING SOON? LET&apos;S GET <span className="text-[#F5D01E]">YOUR SYSTEM READY</span>
-            </div>
-            <a
-              href={WHATSAPP_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#F5D01E] text-[#111111] text-xs font-black uppercase tracking-wider hover:bg-white transition-colors"
-            >
-              Book a Call <ArrowRight className="w-3.5 h-3.5" />
-            </a>
-          </div>
         </div>
       </section>
 
       {/* =================================================================
-          10. BOLD FULL-WIDTH YELLOW CTA BANNER
+          08. COMMON QUESTIONS ACCORDION
          ================================================================= */}
-      <section className="py-10 px-4">
-        <div className="container mx-auto max-w-6xl rounded-3xl border-2 border-[#111111] bg-[#F5D01E] text-[#111111] px-6 sm:px-12 py-14 md:py-20 text-center relative overflow-hidden shadow-[6px_6px_0px_#111111]">
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight leading-[1.06] max-w-3xl mx-auto">
-            YOUR BUSINESS ALREADY LEVELED UP. MAKE YOUR WEBSITE CATCH UP.
-          </h2>
-          <p className="mt-4 text-sm sm:text-base font-semibold text-[#111111]/80 max-w-xl mx-auto">
-            If buyers still need a 20-minute explanation just to trust your offer, your site is doing too little of the selling.
-          </p>
-          <div className="mt-8">
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full border-2 border-[#111111] bg-[#111111] text-[#F5D01E] text-xs md:text-sm font-black uppercase tracking-wider hover:bg-white hover:text-[#111111] transition-colors"
-            >
-              Book a Call &amp; Get Proposal <ArrowRight className="w-4 h-4" />
-            </a>
-          </div>
-
-          {/* Diagonal Ticker Bar */}
-          <div className="mt-10 -mx-12 bg-[#111111] text-[#F5D01E] py-2.5 text-[11px] font-black uppercase tracking-[0.2em] whitespace-nowrap overflow-hidden">
-            WEB &amp; MOBILE APPS &bull; WHATSAPP AI AUTOMATION &bull; PAYSTACK E-COMMERCE &bull; GOOGLE SEO &amp; GBP &bull; REAL ESTATE &amp; HOSPITALITY SYSTEMS &bull;
-          </div>
-        </div>
-      </section>
-
-      {/* =================================================================
-          11. "QUESTIONS FOUNDERS ASK US" BORDERED ACCORDION
-         ================================================================= */}
-      <section id="faq" className="py-16 md:py-24">
+      <section id="faq" className="py-16 md:py-20">
         <div className="container mx-auto px-4 max-w-3xl">
           <h2 className="text-center text-3xl sm:text-4xl font-black uppercase tracking-tight mb-10">
-            QUESTIONS FOUNDERS <span className="text-[#787770]">ASK US</span>
+            COMMON <span className="text-[#787770]">QUESTIONS</span>
           </h2>
 
           <div className="space-y-3">

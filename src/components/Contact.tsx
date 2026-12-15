@@ -10,29 +10,31 @@ declare global {
   }
 }
 
-const serviceDivisions = [
-  "Marketing & Ads (Meta, Google, SEO)",
-  "Digital Products (Web, App, Software)",
-  "CRM & AI Automation",
-  "Brand Identity & Research",
-  "CAC Registration & Compliance",
+const coreRequirements = [
+  "Web & Mobile App Development",
+  "E-Commerce / Direct Booking Store",
+  "WhatsApp AI & CRM Automation",
+  "SEO & Google Business Profile",
+  "Meta & Google Paid Ads",
 ];
 
 const budgetRanges = [
   "Under ₦250,000",
-  "₦250,000 – ₦750,000",
-  "₦750,000 – ₦2,500,000",
+  "₦250,000 - ₦750,000",
+  "₦750,000 - ₦2,500,000",
   "₦2,500,000+",
 ];
 
-const fieldClass =
-  "w-full bg-transparent border-0 border-b border-border px-0 py-3 text-sm sm:text-base text-foreground placeholder:text-muted-foreground/70 focus:outline-none focus:border-foreground transition-colors";
+const inputClass =
+  "w-full rounded-xl border-2 border-[#111111]/25 bg-[#F4F3EB] px-4 py-3 text-sm text-[#111111] placeholder:text-[#787770] focus:outline-none focus:border-[#111111] focus:bg-white transition-colors";
 
 async function hashSHA256(value: string) {
   if (!value || typeof window === "undefined" || !window.crypto?.subtle) return "";
   const data = new TextEncoder().encode(value.trim().toLowerCase());
   const hash = await window.crypto.subtle.digest("SHA-256", data);
-  return Array.from(new Uint8Array(hash)).map((b) => b.toString(16).padStart(2, "0")).join("");
+  return Array.from(new Uint8Array(hash))
+    .map((b) => b.toString(16).padStart(2, "0"))
+    .join("");
 }
 
 const empty = {
@@ -60,7 +62,7 @@ const Contact = () => {
 
     try {
       const detailedMessage = [
-        service ? `[SERVICE DIVISION]: ${service}` : "",
+        service ? `[CORE PILLAR]: ${service}` : "",
         formData.business ? `[BUSINESS / INDUSTRY]: ${formData.business}` : "",
         formData.budget ? `[BUDGET RANGE]: ${formData.budget}` : "",
         `[MESSAGE]:\n${formData.message}`,
@@ -119,7 +121,7 @@ const Contact = () => {
     } catch {
       toast({
         title: "Couldn't send request",
-        description: "Please tap the WhatsApp button below for instant chat.",
+        description: "Please tap the WhatsApp button to chat with us directly.",
         variant: "destructive",
       });
     } finally {
@@ -128,185 +130,185 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-24 md:py-32 border-t border-border">
-      <div className="container mx-auto px-4 grid lg:grid-cols-12 gap-16">
-        {/* Left Column: Context, Trust & Expectations */}
-        <div className="lg:col-span-5 space-y-8">
-          <div>
-            <div className="text-xs font-semibold uppercase tracking-wider text-accent mb-3">
-              08 — Direct Consultation
+    <section id="contact" className="py-16 md:py-24 bg-[#F4F3EB] border-t border-[#111111]/10">
+      <div className="container mx-auto px-4 max-w-6xl">
+        <div className="rounded-3xl border-2 border-[#111111] bg-white shadow-[7px_7px_0px_#111111] overflow-hidden grid lg:grid-cols-12">
+          {/* Left Dark Editorial Panel */}
+          <div className="lg:col-span-5 bg-[#111111] text-white p-8 sm:p-10 flex flex-col justify-between gap-8">
+            <div className="space-y-4">
+              <span className="inline-block px-3 py-1 rounded-full bg-[#F5D01E] text-[#111111] text-[10px] font-black uppercase tracking-widest">
+                Start a Project
+              </span>
+              <h2 className="text-3xl sm:text-4xl font-black uppercase tracking-tight leading-[1.08]">
+                TELL US WHAT YOU WANT TO <span className="text-[#F5D01E]">BUILD.</span>
+              </h2>
+              <p className="text-sm text-white/75 leading-relaxed">
+                Share your goals and timeline. Our lead engineer &amp; strategist will send back a clear, fixed-price Naira proposal within 24 hours.
+              </p>
             </div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-foreground leading-[1.15]">
-              Let&apos;s talk about your project.
-            </h2>
-            <p className="mt-4 text-base text-muted-foreground leading-relaxed font-sans">
-              Whether you need to scale customer acquisition, engineer custom business software, or automate follow-ups, we’re ready to assist.
-            </p>
-          </div>
 
-          <div className="p-6 rounded-2xl bg-card border border-border space-y-4">
-            <h3 className="text-sm font-bold text-foreground uppercase tracking-wider">
-              What happens after you reach out:
-            </h3>
-            <ul className="space-y-3 text-xs sm:text-sm text-muted-foreground">
-              <li className="flex items-start gap-2.5">
-                <Clock className="w-4 h-4 text-accent shrink-0 mt-0.5" />
+            <div className="space-y-4 border-t border-white/15 pt-6 text-xs sm:text-sm text-white/80">
+              <div className="flex items-start gap-3">
+                <Clock className="w-4 h-4 text-[#F5D01E] shrink-0 mt-0.5" />
                 <span>
-                  <strong className="text-foreground">24-Hour Review:</strong> Our lead engineer & strategist evaluates your requirements.
+                  <strong className="text-white">24-Hour Turnaround:</strong> Direct response from the person building your project.
                 </span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="w-4 h-4 text-accent shrink-0 mt-0.5" />
+              </div>
+              <div className="flex items-start gap-3">
+                <CheckCircle2 className="w-4 h-4 text-[#F5D01E] shrink-0 mt-0.5" />
                 <span>
-                  <strong className="text-foreground">Scoped Proposal:</strong> You receive a transparent milestone plan and budget estimate.
+                  <strong className="text-white">Transparent Milestones:</strong> Fixed scope, clear timeline, zero hidden costs.
                 </span>
-              </li>
-              <li className="flex items-start gap-2.5">
-                <Shield className="w-4 h-4 text-accent shrink-0 mt-0.5" />
+              </div>
+              <div className="flex items-start gap-3">
+                <Shield className="w-4 h-4 text-[#F5D01E] shrink-0 mt-0.5" />
                 <span>
-                  <strong className="text-foreground">No High-Pressure Sales:</strong> Just clear technical architecture and strategic options.
+                  <strong className="text-white">100% Ownership:</strong> Your code, domain, and data belong exclusively to you.
                 </span>
-              </li>
-            </ul>
-          </div>
+              </div>
+            </div>
 
-          {/* Quick WhatsApp Alternative */}
-          <div className="pt-2">
-            <span className="text-xs text-muted-foreground block mb-3 font-medium">
-              Prefer an immediate conversation?
-            </span>
-            <a
-              href="https://wa.me/2348082697841?text=Hello%20Sales%20Cowboy%2C%20I%20want%20to%20discuss%20a%20project%20for%20my%20business."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition-colors"
-            >
-              <MessageCircle className="w-4 h-4" />
-              Chat Directly on WhatsApp
-            </a>
-          </div>
-        </div>
-
-        {/* Right Column: Qualification Form */}
-        <div className="lg:col-span-7">
-          <form onSubmit={handleSubmit} className="space-y-8 bg-card/40 p-6 sm:p-10 rounded-3xl border border-border">
-            {/* Service Selection */}
             <div>
-              <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block mb-3">
-                Select Primary Requirement
-              </label>
-              <div className="flex flex-wrap gap-2">
-                {serviceDivisions.map((s) => (
-                  <button
-                    type="button"
-                    key={s}
-                    onClick={() => setService(service === s ? "" : s)}
-                    className={`rounded-lg border px-3.5 py-1.5 text-xs font-medium transition-colors ${
-                      service === s
-                        ? "bg-foreground text-background border-foreground"
-                        : "border-border text-muted-foreground hover:border-foreground hover:text-foreground"
-                    }`}
-                  >
-                    {s}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            <div className="grid sm:grid-cols-2 gap-x-8 gap-y-6">
-              <div>
-                <input
-                  id="name"
-                  name="name"
-                  required
-                  placeholder="Your Full Name *"
-                  value={formData.name}
-                  onChange={handleChange}
-                  className={fieldClass}
-                />
-              </div>
-              <div>
-                <input
-                  id="phone"
-                  name="phone"
-                  required
-                  placeholder="WhatsApp / Phone Number *"
-                  value={formData.phone}
-                  onChange={handleChange}
-                  className={fieldClass}
-                />
-              </div>
-            </div>
-
-            <div className="grid sm:grid-cols-2 gap-x-8 gap-y-6">
-              <div>
-                <input
-                  id="email"
-                  name="email"
-                  type="email"
-                  required
-                  placeholder="Email Address *"
-                  value={formData.email}
-                  onChange={handleChange}
-                  className={fieldClass}
-                />
-              </div>
-              <div>
-                <input
-                  id="business"
-                  name="business"
-                  placeholder="Company / Business Name"
-                  value={formData.business}
-                  onChange={handleChange}
-                  className={fieldClass}
-                />
-              </div>
-            </div>
-
-            {/* Budget Range Selection */}
-            <div>
-              <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider block mb-2">
-                Estimated Project Budget
-              </label>
-              <select
-                id="budget"
-                name="budget"
-                value={formData.budget}
-                onChange={handleChange}
-                className={`${fieldClass} cursor-pointer bg-background`}
+              <a
+                href="https://wa.me/2348104933232?text=Hello%20Sales%20Cowboy!%20I%20want%20to%20discuss%20a%20project%20for%20my%20business."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-[#F5D01E] text-[#111111] text-xs font-black uppercase tracking-wider hover:bg-white transition-colors"
               >
-                <option value="">Select budget tier (optional)</option>
-                {budgetRanges.map((b) => (
-                  <option key={b} value={b}>
-                    {b}
-                  </option>
-                ))}
-              </select>
+                <MessageCircle className="w-4 h-4" />
+                Or Chat Directly on WhatsApp
+              </a>
             </div>
+          </div>
 
-            <div>
-              <textarea
-                id="message"
-                name="message"
-                required
-                rows={3}
-                placeholder="Briefly describe what you want to achieve or current bottlenecks..."
-                value={formData.message}
-                onChange={handleChange}
-                className={`${fieldClass} resize-none`}
-              />
-            </div>
+          {/* Right Form Panel */}
+          <div className="lg:col-span-7 p-6 sm:p-10 bg-white">
+            <form onSubmit={handleSubmit} className="space-y-6">
+              {/* Primary Requirement Pills */}
+              <div>
+                <label className="text-[11px] font-black uppercase tracking-wider text-[#111111] block mb-2.5">
+                  What Do You Need?
+                </label>
+                <div className="flex flex-wrap gap-2">
+                  {coreRequirements.map((req) => (
+                    <button
+                      key={req}
+                      type="button"
+                      onClick={() => setService(req)}
+                      className={`px-3.5 py-2 rounded-full border-[1.5px] text-xs font-bold transition-all ${
+                        service === req
+                          ? "border-[#111111] bg-[#F5D01E] text-[#111111] shadow-[2px_2px_0px_#111111]"
+                          : "border-[#111111]/25 bg-[#F4F3EB] text-[#4A4943] hover:border-[#111111] hover:text-[#111111]"
+                      }`}
+                    >
+                      {req}
+                    </button>
+                  ))}
+                </div>
+              </div>
 
-            <button
-              id="contact-submit"
-              type="submit"
-              disabled={isSubmitting}
-              className="group inline-flex items-center gap-2 rounded-xl bg-foreground text-background px-8 py-4 text-sm sm:text-base font-semibold transition-colors hover:bg-primary disabled:opacity-60"
-            >
-              {isSubmitting ? "Submitting Request..." : "Request Scoped Proposal"}
-              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-            </button>
-          </form>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="text-[11px] font-black uppercase tracking-wider text-[#111111] block mb-1.5">
+                    Your Name *
+                  </label>
+                  <input
+                    name="name"
+                    required
+                    value={formData.name}
+                    onChange={handleChange}
+                    placeholder="e.g., Chinedu Okafor"
+                    className={inputClass}
+                  />
+                </div>
+                <div>
+                  <label className="text-[11px] font-black uppercase tracking-wider text-[#111111] block mb-1.5">
+                    WhatsApp / Phone *
+                  </label>
+                  <input
+                    name="phone"
+                    required
+                    value={formData.phone}
+                    onChange={handleChange}
+                    placeholder="e.g., 0803 123 4567"
+                    className={inputClass}
+                  />
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="text-[11px] font-black uppercase tracking-wider text-[#111111] block mb-1.5">
+                    Email Address *
+                  </label>
+                  <input
+                    type="email"
+                    name="email"
+                    required
+                    value={formData.email}
+                    onChange={handleChange}
+                    placeholder="you@company.com"
+                    className={inputClass}
+                  />
+                </div>
+                <div>
+                  <label className="text-[11px] font-black uppercase tracking-wider text-[#111111] block mb-1.5">
+                    Business / Brand Name
+                  </label>
+                  <input
+                    name="business"
+                    value={formData.business}
+                    onChange={handleChange}
+                    placeholder="e.g., Big Deals Homes"
+                    className={inputClass}
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label className="text-[11px] font-black uppercase tracking-wider text-[#111111] block mb-1.5">
+                  Estimated Budget
+                </label>
+                <select
+                  name="budget"
+                  value={formData.budget}
+                  onChange={handleChange}
+                  className={inputClass}
+                >
+                  <option value="">Select budget range...</option>
+                  {budgetRanges.map((b) => (
+                    <option key={b} value={b}>
+                      {b}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label className="text-[11px] font-black uppercase tracking-wider text-[#111111] block mb-1.5">
+                  Project Details *
+                </label>
+                <textarea
+                  name="message"
+                  required
+                  rows={4}
+                  value={formData.message}
+                  onChange={handleChange}
+                  placeholder="Briefly describe what you want to launch, your target city/market, and desired timeline..."
+                  className={inputClass}
+                />
+              </div>
+
+              <button
+                type="submit"
+                disabled={isSubmitting}
+                className="w-full inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full border-2 border-[#111111] bg-[#111111] text-[#F5D01E] text-xs sm:text-sm font-black uppercase tracking-wider shadow-[3px_3px_0px_#F5D01E] hover:bg-[#F5D01E] hover:text-[#111111] hover:shadow-[3px_3px_0px_#111111] transition-all disabled:opacity-60"
+              >
+                {isSubmitting ? "Sending Request..." : "Request Fixed Proposal"}
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            </form>
+          </div>
         </div>
       </div>
     </section>

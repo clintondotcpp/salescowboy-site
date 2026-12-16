@@ -1,0 +1,13 @@
+name = "salescowboy-whatsapp-workflow"
+main = "src/index.ts"
+compatibility_date = "2024-10-22"
+
+[[workflows]]
+name = "lead-followup-workflow"
+binding = "LEAD_FOLLOWUP_WORKFLOW"
+class_name = "LeadFollowupWorkflow"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "salescowboy-db"
+database_id = "1a6f1620-6dcf-4148-affe-e1d34a59850c"

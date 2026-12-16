@@ -6,6 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { getAuthToken, type User } from "@/lib/auth";
 import { useToast } from "@/hooks/use-toast";
 import AdminBlogManager from "@/components/AdminBlogManager";
+import AdminWhatsAppManager from "@/components/AdminWhatsAppManager";
 import {
   Select,
   SelectContent,
@@ -32,7 +33,7 @@ interface DashboardContentProps {
 }
 
 export default function DashboardContent({ user, onLogout }: DashboardContentProps) {
-  const [activeTab, setActiveTab] = useState<"contacts" | "blog">("contacts");
+  const [activeTab, setActiveTab] = useState<"contacts" | "blog" | "whatsapp">("contacts");
   const [contacts, setContacts] = useState<Contact[]>([]);
   const [loading, setLoading] = useState(true);
   const [page, setPage] = useState(1);
@@ -203,6 +204,12 @@ export default function DashboardContent({ user, onLogout }: DashboardContentPro
             >
               Blog Manager (SEO)
             </Button>
+            <Button
+              variant={activeTab === "whatsapp" ? "default" : "outline"}
+              onClick={() => setActiveTab("whatsapp")}
+            >
+              WhatsApp AI Inbox
+            </Button>
             <Button onClick={onLogout} variant="outline">
               Logout
             </Button>
@@ -214,6 +221,8 @@ export default function DashboardContent({ user, onLogout }: DashboardContentPro
       <main className="container mx-auto px-4 py-8">
         {activeTab === "blog" ? (
           <AdminBlogManager />
+        ) : activeTab === "whatsapp" ? (
+          <AdminWhatsAppManager />
         ) : (
         <Card>
           <CardHeader>

@@ -19,6 +19,7 @@ To modernize commercial haulage in Nigeria, eliminate freight capital gridlock, 
 6. **The Consultant Onboarding & Quota Desk:** A closed-loop referral and licensing engine where authorized freight consultants pay an onboarding fee, operate under dynamic client quota caps, and earn automated commission splits on every completed trip, equipment lease, and automobile sale.
 7. **The Heavy Equipment Leasing Engine:** A full 14-step industrial machinery charter workflow (cranes, excavators, forklifts, lowbeds, barges) with inspection video archives, lease agreements, and caution deposit escrow.
 8. **The Automobile & Heavy-Duty Spare Parts Marketplace:** A dedicated B2B e-commerce catalog for prime movers, flatbeds, tippers, and genuine truck components backed by inspection-based escrow settlement.
+9. **The Admin-Moderated Incident & Community Alert Broadcast System:** A real-time platform notification and reporting channel where verified participants (Contractors, Transporters, Drivers, Consultants) can submit critical highway and operational alerts covering traffic congestion, theft/security incidents, missing goods, missing persons, and route hazards - strictly gated behind Master Admin review and approval before platform-wide broadcast.
 
 ---
 
@@ -80,6 +81,11 @@ To modernize commercial haulage in Nigeria, eliminate freight capital gridlock, 
 ### Module 8: Automobile & Heavy-Duty E-Commerce Marketplace
 * **Classified Vehicle & Parts Catalog:** Dedicated marketplace catalog for prime movers, flatbeds, tippers, and genuine heavy-duty spare parts (engines, axles, tyres, hydraulics).
 * **Inspection-Based Escrow Settlement:** Platform holds buyer funds in escrow until physical delivery inspection is formally signed off, deducting the platform commission and consultant referral split before releasing merchant proceeds.
+
+### Module 9: Admin-Moderated Incident & Community Alert Broadcast System
+* **Participant Field Incident Reporting:** Verified platform participants (Contractors, Transporters, Drivers, and Consultants) can submit real-time alerts covering highway traffic congestion, theft or security incidents, missing goods, missing persons, roadblocks, and route hazards, with location tags and optional photo/video evidence.
+* **Mandatory Admin Approval Gate:** Every submitted publication enters a dedicated pending moderation queue on the Master Admin Dashboard. No alert is visible or broadcast to the network until an authorized Administrator verifies and explicitly approves it.
+* **Platform-Wide Alert Broadcast:** Once approved by Admin, the alert is immediately broadcast across the platform notification feed and push alerts to relevant active participants to protect cargo, drivers, and fleet operations.
 
 ---
 
@@ -159,7 +165,7 @@ Due to the integration of the **Bank Factoring Portal**, **Consultant Licensing 
 ### Milestone Payment Schedule:
 1. **Initial Mobilization Deposit (15% / ₦300,000):** Paid upon contract execution to commence systems architecture, database schema design, consultant licensing engine, geofencing dispatch hub, transporter vault, and multi-portal UI/UX layouts (Weeks 1 – 2).
 2. **Pre-App Store Upload Milestone (22.5% / ₦450,000):** Paid **prior to** mobile app build upload and live deployment on Google Play Store and Apple App Store (Weeks 3 – 4).
-3. **Post-Deployment Final Balance Milestone (62.5% / ₦1,250,000):** Paid after **two (2) months** of verified post-deployment operational use following live launch on Google Play Store and Apple App Store.
+3. **Post-Deployment Final Balance Milestone (62.5% / ₦1,250,000):** Paid after **three (3) months** of verified post-deployment operational use following live launch on Google Play Store and Apple App Store.
 
 ---
 

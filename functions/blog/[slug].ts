@@ -102,6 +102,8 @@ export async function onRequestGet(context: EventContext<Env, any, any>) {
   <meta name="description" content="${metaDesc}" />
   <meta name="keywords" content="${escapeHtml(post.keywords || post.tags || "")}" />
   <meta name="google-site-verification" content="5iMcsN1_wh1-CzLTEkZniLKI01V0_s1ns6lv1heczB0" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L06M0D0Q07"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-L06M0D0Q07');</script>
   <link rel="canonical" href="${canonical}" />
   <meta property="og:title" content="${metaTitle}" />
   <meta property="og:description" content="${metaDesc}" />

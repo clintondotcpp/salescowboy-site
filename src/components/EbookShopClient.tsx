@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -349,7 +350,9 @@ export default function EbookShopClient() {
                     </div>
 
                     <h2 className="text-xl font-black leading-snug tracking-tight">
-                      {book.title}
+                      <Link href={`/shop/${book.slug}/`} className="hover:underline">
+                        {book.title}
+                      </Link>
                     </h2>
 
                     {book.subtitle && (
@@ -393,21 +396,33 @@ export default function EbookShopClient() {
                     )}
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setCheckoutError("");
-                      setCheckoutBook(book);
-                    }}
-                    className={`w-full inline-flex items-center justify-center gap-2 rounded-full border-2 py-3.5 px-5 text-xs sm:text-sm font-black uppercase tracking-wider transition-colors cursor-pointer ${
-                      book.featured
-                        ? "bg-[#F5D01E] border-[#F5D01E] text-[#111111] hover:bg-white hover:border-white"
-                        : "bg-[#111111] border-[#111111] text-[#F4F3EB] hover:bg-[#F5D01E] hover:text-[#111111]"
-                    }`}
-                  >
-                    <Sparkles className="w-4 h-4" />
-                    Buy Now (Instant PDF)
-                  </button>
+                  <div className="space-y-2.5">
+                    <Link
+                      href={`/shop/${book.slug}/`}
+                      className={`w-full inline-flex items-center justify-center gap-2 rounded-full border-2 py-3.5 px-5 text-xs sm:text-sm font-black uppercase tracking-wider transition-colors ${
+                        book.featured
+                          ? "bg-[#F5D01E] border-[#F5D01E] text-[#111111] hover:bg-white hover:border-white"
+                          : "bg-[#111111] border-[#111111] text-[#F4F3EB] hover:bg-[#F5D01E] hover:text-[#111111]"
+                      }`}
+                    >
+                      <Sparkles className="w-4 h-4" />
+                      View Details &amp; Buy
+                    </Link>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setCheckoutError("");
+                        setCheckoutBook(book);
+                      }}
+                      className={`w-full py-2 text-xs font-black uppercase tracking-wider cursor-pointer transition-colors ${
+                        book.featured
+                          ? "text-[#F5D01E] hover:text-white"
+                          : "text-[#4A4943] hover:text-[#111111]"
+                      }`}
+                    >
+                      Quick Checkout (Paystack) &rarr;
+                    </button>
+                  </div>
                 </div>
               </article>
             ))}

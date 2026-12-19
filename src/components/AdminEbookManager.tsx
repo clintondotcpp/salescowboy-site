@@ -32,6 +32,8 @@ interface AdminEbook {
   featured: number;
   status: string;
   downloads_count: number;
+  highlights?: string;
+  who_is_it_for?: string;
 }
 
 interface EbookOrder {
@@ -72,6 +74,8 @@ export default function AdminEbookManager() {
   const [existingCoverUrl, setExistingCoverUrl] = useState("");
   const [existingFileKey, setExistingFileKey] = useState("");
   const [existingFileName, setExistingFileName] = useState("");
+  const [highlights, setHighlights] = useState("");
+  const [whoIsItFor, setWhoIsItFor] = useState("");
   const [pdfFile, setPdfFile] = useState<File | null>(null);
   const [coverFile, setCoverFile] = useState<File | null>(null);
 
@@ -117,6 +121,8 @@ export default function AdminEbookManager() {
     setExistingCoverUrl("");
     setExistingFileKey("");
     setExistingFileName("");
+    setHighlights("");
+    setWhoIsItFor("");
     setPdfFile(null);
     setCoverFile(null);
   };
@@ -135,6 +141,8 @@ export default function AdminEbookManager() {
     setExistingCoverUrl(book.cover_url || "");
     setExistingFileKey(book.file_r2_key || "");
     setExistingFileName(book.file_name || "");
+    setHighlights(book.highlights || "");
+    setWhoIsItFor(book.who_is_it_for || "");
     setPdfFile(null);
     setCoverFile(null);
   };
@@ -159,6 +167,8 @@ export default function AdminEbookManager() {
       form.append("existing_cover_url", existingCoverUrl);
       form.append("existing_file_r2_key", existingFileKey);
       form.append("existing_file_name", existingFileName);
+      form.append("highlights", highlights);
+      form.append("who_is_it_for", whoIsItFor);
       if (pdfFile) form.append("pdf_file", pdfFile);
       if (coverFile) form.append("cover_file", coverFile);
 
@@ -286,6 +296,32 @@ export default function AdminEbookManager() {
             />
           </div>
 
+          <div>
+            <label className="text-xs font-black uppercase block mb-1">
+              What&apos;s Inside / Key Takeaways (1 bullet per line)
+            </label>
+            <textarea
+              rows={3}
+              value={highlights}
+              onChange={(e) => setHighlights(e.target.value)}
+              placeholder={"Step-by-step setup guide\nDone-for-you templates & scripts"}
+              className="w-full rounded-xl border-2 border-[#111111] px-3 py-2 text-xs"
+            />
+          </div>
+
+          <div>
+            <label className="text-xs font-black uppercase block mb-1">
+              Who This Book Is For (1 bullet per line)
+            </label>
+            <textarea
+              rows={2}
+              value={whoIsItFor}
+              onChange={(e) => setWhoIsItFor(e.target.value)}
+              placeholder={"Nigerian SME founders\nReal estate & hospitality teams"}
+              className="w-full rounded-xl border-2 border-[#111111] px-3 py-2 text-xs"
+            />
+          </div>
+
           <div className="grid grid-cols-2 gap-3">
             <div>
               <label className="text-xs font-black uppercase block mb-1">Price (₦ NGN) *</label>
@@ -401,7 +437,16 @@ export default function AdminEbookManager() {
                 {ebooks.map((b) => (
                   <div key={b.id} className="py-3 flex items-center justify-between gap-4">
                     <div>
-                      <div className="font-black text-sm">{b.title}</div>
+                      <div className="font-black text-sm">
+                        <a
+                          href={`/shop/${b.slug}/`}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="hover:underline text-[#111111]"
+                        >
+                          {b.title}
+                        </a>
+                      </div>
                       <div className="text-xs text-muted-foreground">
                         ₦{Number(b.price_ngn).toLocaleString()} &bull; {b.category} &bull;{" "}
                         {b.file_r2_key ? (

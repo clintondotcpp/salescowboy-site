@@ -23,6 +23,8 @@ export interface EbookRow {
   featured: number;
   status: string;
   downloads_count: number;
+  highlights?: string;
+  who_is_it_for?: string;
   created_at: string;
   updated_at: string;
 }

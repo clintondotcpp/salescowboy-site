@@ -18,15 +18,39 @@ export async function onRequest(context: EventContext<EbookEnv, any, any>) {
   try {
     await ensureEbookTables(env.DB);
 
-    // GET: list published ebooks publicly (or all ebooks for admin)
+    // GET: single ebook by slug OR list published ebooks publicly (or all ebooks for admin)
     if (request.method === "GET") {
       const url = new URL(request.url);
+      const slugParam = String(url.searchParams.get("slug") || "").trim();
+
+      if (slugParam) {
+        const book = await env.DB.prepare(
+          "SELECT id, slug, title, subtitle, description, price_ngn, original_price_ngn, cover_url, file_name, category, pages_count, featured, status, downloads_count, highlights, who_is_it_for, created_at FROM ebooks WHERE slug = ? AND status = 'published'"
+        )
+          .bind(slugParam)
+          .first<EbookRow>();
+        if (!book) {
+          return new Response(JSON.stringify({ success: false, error: "Ebook not found" }), {
+            status: 404,
+            headers: EBOOK_CORS,
+          });
+        }
+        return new Response(
+          JSON.stringify({
+            success: true,
+            ebook: book,
+            paystackConfigured: Boolean(env.PAYSTACK_SECRET_KEY),
+          }),
+          { status: 200, headers: EBOOK_CORS }
+        );
+      }
+
       const includeDrafts =
         url.searchParams.get("all") === "1" && (await verifyAdminSession(request, env.DB));
 
       const sql = includeDrafts
         ? "SELECT * FROM ebooks ORDER BY featured DESC, id DESC"
-        : "SELECT id, slug, title, subtitle, description, price_ngn, original_price_ngn, cover_url, file_name, category, pages_count, featured, status, downloads_count, created_at FROM ebooks WHERE status = 'published' ORDER BY featured DESC, id DESC";
+        : "SELECT id, slug, title, subtitle, description, price_ngn, original_price_ngn, cover_url, file_name, category, pages_count, featured, status, downloads_count, highlights, who_is_it_for, created_at FROM ebooks WHERE status = 'published' ORDER BY featured DESC, id DESC";
 
       const res = await env.DB.prepare(sql).all<EbookRow>();
       return new Response(
@@ -63,6 +87,8 @@ export async function onRequest(context: EventContext<EbookEnv, any, any>) {
       let coverUrl = "";
       let fileR2Key = "";
       let fileName = "";
+      let highlights = "";
+      let whoIsItFor = "";
 
       if (contentType.includes("multipart/form-data")) {
         const form = await request.formData();
@@ -79,6 +105,8 @@ export async function onRequest(context: EventContext<EbookEnv, any, any>) {
         coverUrl = String(form.get("existing_cover_url") || "").trim();
         fileR2Key = String(form.get("existing_file_r2_key") || "").trim();
         fileName = String(form.get("existing_file_name") || "").trim();
+        highlights = String(form.get("highlights") || "").trim();
+        whoIsItFor = String(form.get("who_is_it_for") || "").trim();
 
         const slugBase = slugify(title) || `ebook-${Date.now()}`;
 
@@ -119,6 +147,8 @@ export async function onRequest(context: EventContext<EbookEnv, any, any>) {
         coverUrl = String(body.cover_url || "").trim();
         fileR2Key = String(body.file_r2_key || "").trim();
         fileName = String(body.file_name || "").trim();
+        highlights = String(body.highlights || "").trim();
+        whoIsItFor = String(body.who_is_it_for || "").trim();
       }
 
       if (!title || !description) {
@@ -135,7 +165,7 @@ export async function onRequest(context: EventContext<EbookEnv, any, any>) {
           `UPDATE ebooks
            SET title = ?, subtitle = ?, description = ?, price_ngn = ?, original_price_ngn = ?,
                cover_url = ?, file_r2_key = ?, file_name = ?, category = ?, pages_count = ?,
-               featured = ?, status = ?, updated_at = ?
+               featured = ?, status = ?, highlights = ?, who_is_it_for = ?, updated_at = ?
            WHERE id = ?`
         )
           .bind(
@@ -151,6 +181,8 @@ export async function onRequest(context: EventContext<EbookEnv, any, any>) {
             pagesCount,
             featured,
             status,
+            highlights,
+            whoIsItFor,
             nowIso,
             id
           )
@@ -164,8 +196,8 @@ export async function onRequest(context: EventContext<EbookEnv, any, any>) {
 
       const slug = `${slugify(title)}-${Date.now().toString().slice(-4)}`;
       const insert = await env.DB.prepare(
-        `INSERT INTO ebooks (slug, title, subtitle, description, price_ngn, original_price_ngn, cover_url, file_r2_key, file_name, category, pages_count, featured, status, created_at, updated_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+        `INSERT INTO ebooks (slug, title, subtitle, description, price_ngn, original_price_ngn, cover_url, file_r2_key, file_name, category, pages_count, featured, status, highlights, who_is_it_for, created_at, updated_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
       )
         .bind(
           slug,
@@ -181,6 +213,8 @@ export async function onRequest(context: EventContext<EbookEnv, any, any>) {
           pagesCount,
           featured,
           status,
+          highlights,
+          whoIsItFor,
           nowIso,
           nowIso
         )

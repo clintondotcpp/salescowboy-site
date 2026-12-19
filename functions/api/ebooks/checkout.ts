@@ -53,7 +53,7 @@ export async function onRequest(context: EventContext<EbookEnv, any, any>) {
 
     const reference = `SCB-EBK-${Date.now()}-${Math.random().toString(36).slice(2, 7).toUpperCase()}`;
     const origin = new URL(request.url).origin;
-    const callbackUrl = `${origin}/shop/?reference=${encodeURIComponent(reference)}`;
+    const callbackUrl = `${origin}/shop/${encodeURIComponent(ebook.slug)}/?reference=${encodeURIComponent(reference)}`;
 
     // Initialize Paystack Checkout (amount in kobo = NGN * 100)
     const psRes = await fetch("https://api.paystack.co/transaction/initialize", {

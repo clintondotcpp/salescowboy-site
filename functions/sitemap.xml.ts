@@ -7,6 +7,7 @@ const STATIC_ROUTES: { path: string; priority: string; changefreq: string }[] = 
   { path: "/", priority: "1.0", changefreq: "weekly" },
   // Core Specialist Pillars
   { path: "/ai/", priority: "0.95", changefreq: "weekly" },
+  { path: "/shop/", priority: "0.95", changefreq: "weekly" },
   { path: "/software-development/", priority: "0.95", changefreq: "weekly" },
   { path: "/ecommerce/", priority: "0.9", changefreq: "weekly" },
   { path: "/crm-ai-automation/", priority: "0.9", changefreq: "weekly" },

@@ -7,6 +7,7 @@ import { getAuthToken, type User } from "@/lib/auth";
 import { useToast } from "@/hooks/use-toast";
 import AdminBlogManager from "@/components/AdminBlogManager";
 import AdminWhatsAppManager from "@/components/AdminWhatsAppManager";
+import AdminEbookManager from "@/components/AdminEbookManager";
 import {
   Select,
   SelectContent,
@@ -33,7 +34,7 @@ interface DashboardContentProps {
 }
 
 export default function DashboardContent({ user, onLogout }: DashboardContentProps) {
-  const [activeTab, setActiveTab] = useState<"contacts" | "blog" | "whatsapp">("contacts");
+  const [activeTab, setActiveTab] = useState<"contacts" | "blog" | "whatsapp" | "ebooks">("contacts");
   const [contacts, setContacts] = useState<Contact[]>([]);
   const [loading, setLoading] = useState(true);
   const [page, setPage] = useState(1);
@@ -210,6 +211,12 @@ export default function DashboardContent({ user, onLogout }: DashboardContentPro
             >
               WhatsApp AI Inbox
             </Button>
+            <Button
+              variant={activeTab === "ebooks" ? "default" : "outline"}
+              onClick={() => setActiveTab("ebooks")}
+            >
+              Ebook Shop
+            </Button>
             <Button onClick={onLogout} variant="outline">
               Logout
             </Button>
@@ -223,6 +230,8 @@ export default function DashboardContent({ user, onLogout }: DashboardContentPro
           <AdminBlogManager />
         ) : activeTab === "whatsapp" ? (
           <AdminWhatsAppManager />
+        ) : activeTab === "ebooks" ? (
+          <AdminEbookManager />
         ) : (
         <Card>
           <CardHeader>

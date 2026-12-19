@@ -57,6 +57,12 @@ const Header = () => {
             Blog
           </Link>
           <Link
+            href="/shop/"
+            className="px-3.5 py-1.5 rounded-full border border-[#111111] bg-white text-[#111111] hover:bg-[#111111] hover:text-white transition-colors"
+          >
+            Ebook Shop
+          </Link>
+          <Link
             href="/#contact"
             className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border-[1.5px] border-[#111111] bg-[#F5D01E] text-[#111111] hover:bg-[#111111] hover:text-[#F5D01E] transition-colors shadow-[2px_2px_0px_#111111]"
           >
@@ -121,6 +127,13 @@ const Header = () => {
             className="block py-2.5 px-4 rounded-xl border border-[#111111] bg-white text-[#111111]"
           >
             Blog &amp; Pricing Guides
+          </Link>
+          <Link
+            href="/shop/"
+            onClick={() => setMobileMenuOpen(false)}
+            className="block py-2.5 px-4 rounded-xl border border-[#111111] bg-white text-[#111111]"
+          >
+            Ebook Shop
           </Link>
           <Link
             href="/#faq"

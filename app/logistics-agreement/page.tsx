@@ -75,7 +75,7 @@ interface AgreementState {
 
 const DEFAULT_LOGISTICS_AGREEMENT_STATE: AgreementState = {
   agreementId: "SDA-2026-P54-882",
-  effectiveDate: "2026-11-02",
+  effectiveDate: "2026-12-30",
   
   developerName: "Sales Cowboy Marketing Solutions",
   developerLegalName: "SALES COWBOY MARKETING SOLUTIONS",
